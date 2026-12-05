@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="MEG AND GREG GROUP, LLC (WOSB | CAGE: 23WQ7 | UEI: NHRHWGBQ2MV3) — Government Workforce Lodging, Military Billeting &amp; Mobilization Logistics (NAICS 721110 / PSC V231), plus GPC Micro-Purchase kitting, market research, and supplier vetting.">
-    <title>MEG AND GREG GROUP, LLC | Government Workforce Lodging &amp; Federal Logistics</title>
+    <title>MEG AND GREG GROUP, LLC | Government Workforce Lodging, Billeting &amp; Federal Logistics</title>
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -24,7 +24,7 @@
         }
 
         function forceScrollTop() {
-            const validHashes = ['#hero', '#acquisition', '#capabilities', '#process', '#vendor-profile', '#contact'];
+            const validHashes = ['#hero', '#acquisition', '#pcard-menu', '#capabilities', '#process', '#vendor-profile', '#contact'];
             if (!validHashes.includes(window.location.hash)) {
                 if (window.location.hash) {
                     history.replaceState(null, '', window.location.pathname + window.location.search);
@@ -242,6 +242,16 @@
             <div class="p-4 sm:p-5 space-y-1.5">
                 <p class="px-3 pb-1 text-[10px] font-extrabold uppercase tracking-widest text-slate-400">Federal Procurement Navigation</p>
 
+                <a href="#pcard-menu" class="drawer-nav-link flex items-center gap-3.5 p-3 rounded-2xl hover:bg-slate-50 text-brand-navy transition-colors group">
+                    <span class="w-10 h-10 rounded-xl bg-amber-50 text-amber-800 group-hover:bg-brand-navy group-hover:text-brand-brightgold flex items-center justify-center shrink-0 transition-colors">
+                        <i class="fas fa-credit-card text-sm"></i>
+                    </span>
+                    <div>
+                        <span class="block text-sm font-extrabold">P-Card Menu (&le; $2,500)</span>
+                        <span class="block text-xs text-slate-500">Flat-Rate Instant Stripe Checkout</span>
+                    </div>
+                </a>
+
                 <a href="#acquisition" class="drawer-nav-link flex items-center gap-3.5 p-3 rounded-2xl hover:bg-slate-50 text-brand-navy transition-colors group">
                     <span class="w-10 h-10 rounded-xl bg-blue-50 text-brand-navy group-hover:bg-brand-navy group-hover:text-brand-brightgold flex items-center justify-center shrink-0 transition-colors">
                         <i class="fas fa-hotel text-sm"></i>
@@ -359,7 +369,7 @@
                     </div>
 
                     <h1 class="text-3xl sm:text-5xl lg:text-[3.15rem] font-black tracking-tight text-brand-navy leading-[1.12]">
-                        Mission-Ready Government Workforce Lodging &amp; <span class="text-brand-blue">Field Logistics.</span>
+                        Mission-Ready Government Workforce Lodging, Billeting &amp; <span class="text-brand-blue">Field Logistics.</span>
                     </h1>
 
                     <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
@@ -497,7 +507,149 @@
     </section>
 
     <!-- =====================================================================
-         2. ACQUISITION PATHWAYS & WORKFORCE LODGING OFFERINGS
+         2. FLAT-RATE P-CARD MICRO-PURCHASE MENU (DIRECT STRIPE CHECKOUT)
+         ===================================================================== -->
+    <section id="pcard-menu" class="py-12 md:py-20 bg-white border-t border-slate-200/70 transition-colors">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8 md:mb-10">
+                <div class="max-w-3xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-extrabold uppercase tracking-wider mb-2">
+                        <i class="fas fa-credit-card text-emerald-600"></i>
+                        <span>GSA SmartPay (Visa / Mastercard) &bull; No Formal Solicitation Required</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-1 mb-2">Flat-Rate P-Card Micro-Purchase Menu</h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Pre-scoped, fixed-price services structured cleanly under the <strong>$2,500 SCLS</strong> and <strong>$15,000 federal micro-purchase</strong> thresholds. Cardholders and prime buyers can order directly via Stripe with itemized receipts and WOSB credit.
+                    </p>
+                </div>
+                <div class="shrink-0 flex flex-wrap items-center gap-2 text-xs font-bold text-slate-600">
+                    <span class="px-3 py-1.5 rounded-xl bg-slate-100 border border-slate-200"><i class="fas fa-shield-halved text-brand-navy mr-1.5"></i>SAM Active &bull; Sec. 889 Compliant</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-slate-100 border border-slate-200"><i class="fas fa-receipt text-brand-blue mr-1.5"></i>Itemized Audit Receipt</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 items-stretch">
+                <!-- P-Card Item 1: Supplier Readiness & Visibility Audit -->
+                <div class="rounded-2xl bg-slate-50/60 border border-slate-200 hover:border-brand-navy/40 p-6 flex flex-col justify-between transition-all shadow-xs hover:shadow-md">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-brand-navy border border-brand-blue/25 text-[11px] font-extrabold uppercase tracking-wider">NAICS 541611 / 541614</span>
+                            <span class="text-[11px] font-bold text-slate-500"><i class="far fa-clock mr-1"></i>3-Day Turnaround</span>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-brand-navy">Supplier Readiness &amp; Visibility Audit</h3>
+                        <div class="my-3 flex items-baseline gap-2">
+                            <span class="text-3xl font-black text-brand-navy">$950</span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Flat Fee &bull; P-Card Ready</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mb-5">
+                            Pre-vetting audit for a prospective small-business vendor or domestic shop to flag compliance, certification, and RFQ documentation gaps before onboarding.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-700 border-t border-slate-200/80 pt-4 mb-6">
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>60-second buyer vetting &amp; digital capability review</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>ISO/AS9100, SAM.gov &amp; Sec. 889 compliance check</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Written readiness scorecard &amp; gap remediation brief</span></li>
+                        </ul>
+                    </div>
+                    <div class="space-y-2">
+                        <button type="button" onclick="openPcardCheckout('audit')"
+                            class="cursor-pointer w-full py-3.5 px-5 rounded-xl bg-brand-navy hover:bg-brand-blue active:scale-[0.99] text-white font-bold text-sm transition-all shadow-sm flex items-center justify-center gap-2">
+                            <i class="fas fa-lock text-xs text-brand-brightgold"></i>
+                            <span>Order with P-Card ($950)</span>
+                        </button>
+                        <a href="#contact" onclick="selectInquiry('a written quote for the $950 Supplier Readiness & Visibility Audit (P-Card)', 'GPC Micro-Purchase (Up to $15,000)')"
+                            class="block text-center py-2 text-xs font-bold text-slate-500 hover:text-brand-navy transition-colors">
+                            Need a written quote first? Request here &rarr;
+                        </a>
+                    </div>
+                </div>
+
+                <!-- P-Card Item 2 (Featured): Local Supplier Vetting & Site Walkthrough -->
+                <div class="rounded-2xl bg-white border-2 border-brand-navy p-6 flex flex-col justify-between shadow-lg relative">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-lg bg-brand-navy text-brand-brightgold text-[11px] font-extrabold uppercase tracking-wider">Most Requested &bull; NAICS 541910</span>
+                            <span class="text-[11px] font-bold text-brand-blue"><i class="far fa-clock mr-1"></i>72-Hr Report</span>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-brand-navy">Local Supplier Vetting &amp; Site Walkthrough</h3>
+                        <div class="my-3 flex items-baseline gap-2">
+                            <span class="text-3xl font-black text-brand-navy">$1,250</span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Flat Fee &bull; P-Card Ready</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mb-5">
+                            On-site physical verification of an Ohio Valley or regional shop or lodging property—confirming real equipment, active floor capacity, and facility standards.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-700 border-t border-slate-100 pt-4 mb-6">
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>In-person facility walkthrough &amp; leadership interview</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Equipment, press/CNC capacity &amp; quality-floor check</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Photo-backed verification report delivered in 72 hours</span></li>
+                        </ul>
+                    </div>
+                    <div class="space-y-2">
+                        <button type="button" onclick="openPcardCheckout('walkthrough')"
+                            class="cursor-pointer w-full py-3.5 px-5 rounded-xl bg-brand-gold hover:bg-brand-brightgold active:scale-[0.99] text-brand-navy font-extrabold text-sm transition-all shadow-sm flex items-center justify-center gap-2">
+                            <i class="fas fa-lock text-xs"></i>
+                            <span>Order with P-Card ($1,250)</span>
+                        </button>
+                        <a href="#contact" onclick="selectInquiry('a written quote for the $1,250 Local Supplier Vetting & Site Walkthrough (P-Card)', 'Site Walkthroughs & Facility Vetting')"
+                            class="block text-center py-2 text-xs font-bold text-slate-500 hover:text-brand-navy transition-colors">
+                            Need a written quote first? Request here &rarr;
+                        </a>
+                    </div>
+                </div>
+
+                <!-- P-Card Item 3: Regional Market Research Sprint -->
+                <div class="rounded-2xl bg-slate-50/60 border border-slate-200 hover:border-brand-navy/40 p-6 flex flex-col justify-between transition-all shadow-xs hover:shadow-md">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-900 border border-amber-200 text-[11px] font-extrabold uppercase tracking-wider">FAR Part 10 &bull; NAICS 541910</span>
+                            <span class="text-[11px] font-bold text-slate-500"><i class="far fa-clock mr-1"></i>5-Day Delivery</span>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-brand-navy">Regional Market Research Sprint</h3>
+                        <div class="my-3 flex items-baseline gap-2">
+                            <span class="text-3xl font-black text-brand-navy">$2,100</span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Flat Fee &bull; P-Card Ready</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mb-5">
+                            Targeted FAR Part 10 supplier sourcing delivering a vetted shortlist of 5 to 10 capable Ohio Valley / Midwest shops for a specific part, material, or obsolescence gap.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-700 border-t border-slate-200/80 pt-4 mb-6">
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>5–10 vetted domestic shops with direct RFQ contacts</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Buy American, Berry Amendment &amp; Sec. 889 screening</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Audit-ready FAR Part 10 summary sheet for contract file</span></li>
+                        </ul>
+                    </div>
+                    <div class="space-y-2">
+                        <button type="button" onclick="openPcardCheckout('research')"
+                            class="cursor-pointer w-full py-3.5 px-5 rounded-xl bg-brand-navy hover:bg-brand-blue active:scale-[0.99] text-white font-bold text-sm transition-all shadow-sm flex items-center justify-center gap-2">
+                            <i class="fas fa-lock text-xs text-brand-brightgold"></i>
+                            <span>Order with P-Card ($2,100)</span>
+                        </button>
+                        <a href="#contact" onclick="selectInquiry('a written quote for the $2,100 Regional Market Research Sprint (P-Card)', 'Consulting & Market Research')"
+                            class="block text-center py-2 text-xs font-bold text-slate-500 hover:text-brand-navy transition-colors">
+                            Need a written quote first? Request here &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom P-Card Assurance Strip -->
+            <div class="mt-6 p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-600">
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-1.5 font-semibold">
+                    <span class="text-brand-navy font-extrabold"><i class="fas fa-credit-card text-brand-blue mr-1.5"></i>GSA SmartPay Accepted via Stripe</span>
+                    <span class="hidden sm:inline text-slate-300">|</span>
+                    <span>CAGE: <strong class="text-brand-navy">23WQ7</strong></span>
+                    <span class="hidden sm:inline text-slate-300">|</span>
+                    <span>UEI: <strong class="text-brand-navy">NHRHWGBQ2MV3</strong></span>
+                    <span class="hidden sm:inline text-slate-300">|</span>
+                    <span>WOSB Small-Business Credit</span>
+                </div>
+                <span class="text-[11px] font-bold text-emerald-700 shrink-0"><i class="fas fa-check-circle mr-1"></i>Immediate PDF Receipt Issued</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         2B. ACQUISITION PATHWAYS & WORKFORCE LODGING OFFERINGS
          ===================================================================== -->
     <section id="acquisition" class="py-12 md:py-24 bg-slate-50 border-y border-slate-200/70 transition-colors">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
@@ -1205,8 +1357,161 @@
         </div>
     </footer>
 
+    <!-- P-Card Pre-Checkout Summary Modal (Replaces Separate Checkout Pages) -->
+    <div id="pcard-modal" role="dialog" aria-modal="true" aria-labelledby="pcard-modal-title" aria-hidden="true"
+        class="no-print fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm">
+        <div class="relative w-full max-w-lg rounded-3xl bg-white shadow-2xl border border-slate-200 overflow-hidden step-animate">
+            <!-- Modal Header -->
+            <div class="bg-brand-navy text-white px-6 py-5 flex items-start justify-between gap-4">
+                <div>
+                    <span id="pcard-modal-naics" class="inline-block px-2.5 py-0.5 rounded-md bg-white/10 text-brand-brightgold text-[10px] font-extrabold uppercase tracking-wider mb-1.5">NAICS 541910</span>
+                    <h3 id="pcard-modal-title" class="text-lg sm:text-xl font-extrabold leading-tight">Service Name</h3>
+                    <p id="pcard-modal-turnaround" class="text-xs text-slate-300 mt-1">Turnaround info</p>
+                </div>
+                <button type="button" onclick="closePcardCheckout()" aria-label="Close P-Card Checkout Summary"
+                    class="cursor-pointer w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center shrink-0 transition-colors">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-6 space-y-5">
+                <div class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                    <div>
+                        <span class="block text-[10px] font-extrabold uppercase tracking-wider text-slate-400">Firm-Fixed-Price Total</span>
+                        <span id="pcard-modal-price" class="text-2xl font-black text-brand-navy">$0</span>
+                    </div>
+                    <div class="text-right text-[11px] font-semibold text-slate-600">
+                        <span class="block text-emerald-700 font-extrabold"><i class="fas fa-check-circle mr-1"></i>GSA SmartPay / P-Card</span>
+                        <span>CAGE: 23WQ7 &bull; WOSB</span>
+                    </div>
+                </div>
+
+                <div>
+                    <p class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2.5">Included Deliverables</p>
+                    <ul id="pcard-modal-list" class="space-y-2 text-xs sm:text-sm text-slate-700"></ul>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-blue-50/70 border border-brand-blue/20 text-xs text-slate-700 leading-relaxed">
+                    <i class="fas fa-info-circle text-brand-blue mr-1.5"></i>
+                    <strong>After Checkout:</strong> Stripe emails your itemized receipt immediately. Megan French will reach out within 2 business hours to confirm your target shop, site, or sourcing parameters.
+                </div>
+
+                <div class="space-y-2.5 pt-1">
+                    <button type="button" id="pcard-stripe-proceed"
+                        class="cursor-pointer w-full py-3.5 px-5 rounded-xl bg-brand-navy hover:bg-brand-blue active:scale-[0.99] text-white font-extrabold text-sm shadow-md transition-all flex items-center justify-center gap-2">
+                        <i class="fas fa-lock text-brand-brightgold text-xs"></i>
+                        <span>Proceed to Secure Stripe Checkout</span>
+                        <i class="fas fa-arrow-up-right-from-square text-xs opacity-80"></i>
+                    </button>
+                    <button type="button" id="pcard-quote-fallback"
+                        class="cursor-pointer w-full py-2.5 px-4 rounded-xl border border-slate-200 hover:border-brand-navy text-slate-600 hover:text-brand-navy font-bold text-xs transition-colors">
+                        Request Formal Written Quote Instead
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- Interactive Logic -->
     <script>
+        /* =====================================================================
+           STRIPE PAYMENT LINKS CONFIGURATION
+           Paste your live https://buy.stripe.com/... links below for each item.
+           Until a live link is added, clicking checkout guides the buyer to the
+           pre-filled RFQ/Order form so no broken link is ever shown.
+           ===================================================================== */
+        const STRIPE_PAYMENT_LINKS = {
+            audit: 'https://buy.stripe.com/6oUeVd6Fv2220IL93O3AY03',
+            walkthrough: 'https://buy.stripe.com/5kQaEX6FvayyfDF3Ju3AY04',
+            research: 'https://buy.stripe.com/dRm8wP3tjfSS1MPfsc3AY05'
+        };
+
+        const PCARD_CATALOG = {
+            audit: {
+                title: 'Supplier Readiness & Visibility Audit',
+                price: '$950',
+                naics: 'NAICS 541611 / 541614 • WOSB',
+                turnaround: 'Flat Fee • 3-Business-Day Turnaround',
+                sector: 'GPC Micro-Purchase (Up to $15,000)',
+                deliverables: [
+                    '60-second buyer vetting & digital capability audit',
+                    'ISO/AS9100, SAM.gov & NDAA Sec. 889 compliance check',
+                    'Written readiness scorecard & gap remediation brief',
+                    'Itemized PDF receipt for cardholder audit file'
+                ]
+            },
+            walkthrough: {
+                title: 'Local Supplier Vetting & Site Walkthrough',
+                price: '$1,250',
+                naics: 'NAICS 541910 / 541614 • WOSB',
+                turnaround: 'Flat Fee • Photo-Backed Report in 72 Hours',
+                sector: 'Site Walkthroughs & Facility Vetting',
+                deliverables: [
+                    'In-person Ohio Valley / regional facility walkthrough',
+                    'Physical verification of equipment, capacity & shop floor',
+                    'Photo-documented compliance & readiness report in 72 hours',
+                    'Itemized PDF receipt for cardholder audit file'
+                ]
+            },
+            research: {
+                title: 'Regional Market Research Sprint',
+                price: '$2,100',
+                naics: 'FAR Part 10 • NAICS 541910 • WOSB',
+                turnaround: 'Flat Fee • 5-Business-Day Delivery',
+                sector: 'Consulting & Market Research',
+                deliverables: [
+                    'Vetted shortlist of 5–10 capable regional shops with RFQ contacts',
+                    'Buy American, Berry Amendment & NDAA Sec. 889 screening',
+                    'Audit-ready FAR Part 10 summary brief for contract file',
+                    'Itemized PDF receipt for cardholder audit file'
+                ]
+            }
+        };
+
+        let activePcardKey = null;
+
+        /**
+         * Opens the P-Card Pre-Checkout Summary Modal for a selected offering.
+         * @param {string} key - 'audit', 'walkthrough', or 'research'.
+         */
+        function openPcardCheckout(key) {
+            try {
+                const item = PCARD_CATALOG[key];
+                const modal = document.getElementById('pcard-modal');
+                if (!item || !modal) return;
+
+                activePcardKey = key;
+                document.getElementById('pcard-modal-naics').textContent = item.naics;
+                document.getElementById('pcard-modal-title').textContent = item.title;
+                document.getElementById('pcard-modal-turnaround').textContent = item.turnaround;
+                document.getElementById('pcard-modal-price').textContent = item.price;
+
+                const listEl = document.getElementById('pcard-modal-list');
+                listEl.innerHTML = item.deliverables
+                    .map(d => `<li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-emerald-600 mt-0.5"></i><span>${d}</span></li>`)
+                    .join('');
+
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                modal.setAttribute('aria-hidden', 'false');
+            } catch (err) {
+                console.error('Error opening P-Card checkout modal:', err);
+            }
+        }
+
+        /**
+         * Closes the P-Card Pre-Checkout Summary Modal.
+         */
+        function closePcardCheckout() {
+            const modal = document.getElementById('pcard-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            modal.setAttribute('aria-hidden', 'true');
+            activePcardKey = null;
+        }
+
         /**
          * Displays a transient toast notification without using alert().
          * @param {string} message - Notification text.
@@ -1359,7 +1664,59 @@
                 if (e.key === 'Escape' && hamburgerBtn && hamburgerBtn.getAttribute('aria-expanded') === 'true') {
                     setNavDrawerState(false);
                 }
+                if (e.key === 'Escape' && activePcardKey) {
+                    closePcardCheckout();
+                }
             });
+
+            /* P-Card Pre-Checkout Modal Actions */
+            const pcardModal = document.getElementById('pcard-modal');
+            const pcardProceedBtn = document.getElementById('pcard-stripe-proceed');
+            const pcardQuoteBtn = document.getElementById('pcard-quote-fallback');
+
+            if (pcardModal) {
+                pcardModal.addEventListener('click', (e) => {
+                    if (e.target === pcardModal) closePcardCheckout();
+                });
+            }
+
+            if (pcardProceedBtn) {
+                pcardProceedBtn.addEventListener('click', () => {
+                    if (!activePcardKey) return;
+                    const stripeUrl = STRIPE_PAYMENT_LINKS[activePcardKey];
+                    const item = PCARD_CATALOG[activePcardKey];
+
+                    if (stripeUrl && stripeUrl.startsWith('https://')) {
+                        window.open(stripeUrl, '_blank', 'noopener,noreferrer');
+                        closePcardCheckout();
+                    } else {
+                        closePcardCheckout();
+                        selectInquiry(`a P-Card payment link for the ${item.price} ${item.title}`, item.sector);
+                        showToast('Direct Stripe link is being finalized—submit below and we will email your P-Card link immediately.');
+                        const contactEl = document.getElementById('contact');
+                        if (contactEl) {
+                            const headerHeight = siteHeader ? siteHeader.offsetHeight : 96;
+                            const topPos = contactEl.getBoundingClientRect().top + window.scrollY - headerHeight - 8;
+                            window.scrollTo({ top: Math.max(0, topPos), behavior: 'smooth' });
+                        }
+                    }
+                });
+            }
+
+            if (pcardQuoteBtn) {
+                pcardQuoteBtn.addEventListener('click', () => {
+                    if (!activePcardKey) return;
+                    const item = PCARD_CATALOG[activePcardKey];
+                    closePcardCheckout();
+                    selectInquiry(`a formal written quote for the ${item.price} ${item.title} (P-Card)`, item.sector);
+                    const contactEl = document.getElementById('contact');
+                    if (contactEl) {
+                        const headerHeight = siteHeader ? siteHeader.offsetHeight : 96;
+                        const topPos = contactEl.getBoundingClientRect().top + window.scrollY - headerHeight - 8;
+                        window.scrollTo({ top: Math.max(0, topPos), behavior: 'smooth' });
+                    }
+                });
+            }
 
             drawerNavLinks.forEach(link => {
                 link.addEventListener('click', (e) => {
