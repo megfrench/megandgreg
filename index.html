@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="MEG AND GREG GROUP, LLC (WOSB | CAGE: 23WQ7 | UEI: NHRHWGBQ2MV3) — Government Workforce Lodging, Military Billeting &amp; Mobilization Logistics (NAICS 721110 / PSC V231), plus GPC Micro-Purchase kitting, market research, and supplier vetting.">
-    <title>MEG AND GREG GROUP, LLC | Government Workforce Lodging, Billeting &amp; Federal Logistics</title>
+    <meta name="description" content="MEG AND GREG GROUP, LLC (WOSB | CAGE: 23WQ7 | UEI: NHRHWGBQ2MV3) provides a single domestic point of contact for vetted ISO 9001 injection molding, CNC machining, kitting, and supplier vetting in South Central Ohio.">
+    <title>MEG AND GREG GROUP, LLC | Domestic Manufacturing Capacity, Kitting &amp; WOSB Sourcing</title>
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -24,7 +24,7 @@
         }
 
         function forceScrollTop() {
-            const validHashes = ['#hero', '#acquisition', '#pcard-menu', '#capabilities', '#process', '#vendor-profile', '#contact'];
+            const validHashes = ['#hero', '#capacity', '#pcard-menu', '#shop-programs', '#process', '#vendor-profile', '#contact'];
             if (!validHashes.includes(window.location.hash)) {
                 if (window.location.hash) {
                     history.replaceState(null, '', window.location.pathname + window.location.search);
@@ -43,7 +43,7 @@
         });
         window.addEventListener('pageshow', forceScrollTop);
 
-        /* Tailwind custom theme palette aligned to MEG AND GREG GROUP, LLC federal identity */
+        /* Tailwind custom theme palette aligned to MEG AND GREG GROUP, LLC brand identity */
         if (typeof tailwind !== 'undefined') {
             tailwind.config = {
                 theme: {
@@ -52,13 +52,6 @@
                             sans: ['Inter', 'sans-serif'],
                         },
                         colors: {
-                            primary: {
-                                50: '#eef2ff',
-                                100: '#e0e7ff',
-                                500: '#4f46e5',
-                                600: '#4338ca',
-                                700: '#3730a3',
-                            },
                             brand: {
                                 navy: '#13294B',
                                 deep: '#0c1b33',
@@ -101,7 +94,7 @@
         .step-animate {
             animation: stepSwap 0.25s ease-out forwards;
         }
-        /* Clean print layout so Contracting Officers can print the Federal Vendor Profile */
+        /* Clean print layout so Buyers and Contracting Officers can print the Vendor Profile */
         @media print {
             .no-print {
                 display: none !important;
@@ -118,9 +111,9 @@
     <!-- Custom Toast Notification Container -->
     <div id="toast-container" aria-live="polite" class="no-print fixed top-24 md:top-auto md:bottom-5 right-4 left-4 md:left-auto z-50 flex flex-col gap-2 pointer-events-none"></div>
 
-    <!-- Top Federal Credential Strip + Main Navigation Wrapper -->
+    <!-- Top Credential Strip + Main Navigation Wrapper -->
     <header id="site-header" class="no-print fixed top-0 left-0 right-0 z-40 transition-all duration-200">
-        <!-- Government Quick-Verify Credential Ribbon -->
+        <!-- Quick-Verify Credential Ribbon -->
         <div class="bg-brand-navy text-slate-200 border-b border-white/10 text-[11px] sm:text-xs">
             <div class="max-w-6xl mx-auto px-3 sm:px-6 py-1.5 flex flex-wrap items-center justify-between gap-2">
                 <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-semibold">
@@ -134,10 +127,10 @@
                     <span class="hidden sm:inline">UEI: <strong class="text-white">NHRHWGBQ2MV3</strong></span>
                     <span class="hidden md:inline text-white/25">|</span>
                     <span class="hidden md:inline text-emerald-300 font-bold">
-                        <i class="fas fa-hotel mr-1"></i>NAICS 721110 / PSC V231 &bull; GPC &amp; WAWF Ready
+                        <i class="fas fa-industry mr-1"></i>Vetted Ohio Capacity &bull; GPC &amp; WAWF Ready
                     </span>
                 </div>
-                <button type="button" onclick="copyText('MEG AND GREG GROUP, LLC | WOSB | CAGE: 23WQ7 | UEI: NHRHWGBQ2MV3 | NAICS: 721110 / PSC V231', 'Copied CAGE, UEI & Lodging NAICS')"
+                <button type="button" onclick="copyText('MEG AND GREG GROUP, LLC | WOSB | CAGE: 23WQ7 | UEI: NHRHWGBQ2MV3 | South Central Ohio Manufacturing & Sourcing', 'Copied CAGE & UEI credentials')"
                     class="cursor-pointer inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-white/10 hover:bg-white/20 text-[10px] sm:text-[11px] font-bold text-white transition-colors">
                     <i class="fas fa-copy text-brand-brightgold text-[10px]"></i>
                     <span>Copy CAGE / UEI</span>
@@ -196,16 +189,23 @@
                         <span class="block text-xs sm:text-base md:text-lg font-extrabold tracking-tight text-brand-navy truncate">
                             MEG &amp; GREG<span class="hidden sm:inline"> GROUP</span><span class="text-brand-gold">.</span>
                         </span>
-                        <span class="hidden sm:block text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-0.5">Government Workforce Lodging &amp; Federal Logistics</span>
+                        <span class="hidden sm:block text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-0.5">Domestic Manufacturing Capacity &amp; WOSB Sourcing</span>
                     </div>
                 </a>
 
-                <!-- Clean Right Action Cluster: Compact Quote CTA + Hamburger Menu Toggle -->
+                <!-- Desktop Quick Links -->
+                <div class="hidden lg:flex items-center gap-5 text-xs font-bold text-slate-600">
+                    <a href="#capacity" class="hover:text-brand-navy transition-colors">Open Capacity</a>
+                    <a href="#pcard-menu" class="hover:text-brand-navy transition-colors">P-Card Menu</a>
+                    <a href="#shop-programs" class="hover:text-brand-navy transition-colors">For Shop Owners</a>
+                    <a href="#vendor-profile" class="hover:text-brand-navy transition-colors">Vendor Profile</a>
+                </div>
+
+                <!-- Right Action Cluster: Send RFQ + Hamburger Menu Toggle -->
                 <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-                    <a href="#contact" onclick="selectInquiry('a Government Workforce Lodging / Room-Block RFQ quote', 'Government Workforce Lodging & Billeting (NAICS 721110)')"
+                    <a href="#contact" onclick="selectInquiry('open domestic manufacturing capacity or a custom part quote', 'Buyer RFQ: Injection Molding (125 to 400 Ton)')"
                        class="inline-flex items-center justify-center gap-1.5 px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl bg-brand-navy hover:bg-brand-blue active:scale-95 text-white font-bold text-[11px] sm:text-xs uppercase tracking-wider transition-all shadow-sm whitespace-nowrap">
-                        <span class="sm:hidden">Lodging Quote</span>
-                        <span class="hidden sm:inline">Lodging Quote</span>
+                        <span>Send an RFQ</span>
                         <i class="fas fa-arrow-right text-[10px] text-brand-brightgold"></i>
                     </a>
 
@@ -230,7 +230,7 @@
             <div class="px-6 py-5 bg-brand-navy text-white flex items-center justify-between gap-3 border-b border-white/10">
                 <div>
                     <span class="block text-sm font-extrabold tracking-tight">MEG &amp; GREG GROUP<span class="text-brand-gold">.</span></span>
-                    <span class="block text-[10px] font-bold uppercase tracking-widest text-slate-300 mt-0.5">WOSB &bull; CAGE: 23WQ7 &bull; NAICS 721110</span>
+                    <span class="block text-[10px] font-bold uppercase tracking-widest text-slate-300 mt-0.5">WOSB &bull; CAGE: 23WQ7 &bull; Ohio Capacity</span>
                 </div>
                 <button type="button" id="nav-drawer-close" aria-label="Close Navigation Menu"
                     class="cursor-pointer w-10 h-10 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors">
@@ -240,35 +240,35 @@
 
             <!-- Drawer Navigation Links -->
             <div class="p-4 sm:p-5 space-y-1.5">
-                <p class="px-3 pb-1 text-[10px] font-extrabold uppercase tracking-widest text-slate-400">Federal Procurement Navigation</p>
+                <p class="px-3 pb-1 text-[10px] font-extrabold uppercase tracking-widest text-slate-400">Navigation</p>
+
+                <a href="#capacity" class="drawer-nav-link flex items-center gap-3.5 p-3 rounded-2xl hover:bg-slate-50 text-brand-navy transition-colors group">
+                    <span class="w-10 h-10 rounded-xl bg-blue-50 text-brand-navy group-hover:bg-brand-navy group-hover:text-brand-brightgold flex items-center justify-center shrink-0 transition-colors">
+                        <i class="fas fa-industry text-sm"></i>
+                    </span>
+                    <div>
+                        <span class="block text-sm font-extrabold">Open Ohio Capacity</span>
+                        <span class="block text-xs text-slate-500">ISO 9001 Molding, CNC, Kitting &amp; Docks</span>
+                    </div>
+                </a>
 
                 <a href="#pcard-menu" class="drawer-nav-link flex items-center gap-3.5 p-3 rounded-2xl hover:bg-slate-50 text-brand-navy transition-colors group">
                     <span class="w-10 h-10 rounded-xl bg-amber-50 text-amber-800 group-hover:bg-brand-navy group-hover:text-brand-brightgold flex items-center justify-center shrink-0 transition-colors">
                         <i class="fas fa-credit-card text-sm"></i>
                     </span>
                     <div>
-                        <span class="block text-sm font-extrabold">P-Card Menu (&le; $2,500)</span>
-                        <span class="block text-xs text-slate-500">Flat-Rate Instant Stripe Checkout</span>
+                        <span class="block text-sm font-extrabold">Flat-Rate P-Card Menu</span>
+                        <span class="block text-xs text-slate-500">Audits, Site Walkthroughs &amp; Research</span>
                     </div>
                 </a>
 
-                <a href="#acquisition" class="drawer-nav-link flex items-center gap-3.5 p-3 rounded-2xl hover:bg-slate-50 text-brand-navy transition-colors group">
-                    <span class="w-10 h-10 rounded-xl bg-blue-50 text-brand-navy group-hover:bg-brand-navy group-hover:text-brand-brightgold flex items-center justify-center shrink-0 transition-colors">
-                        <i class="fas fa-hotel text-sm"></i>
+                <a href="#shop-programs" class="drawer-nav-link flex items-center gap-3.5 p-3 rounded-2xl hover:bg-slate-50 text-brand-navy transition-colors group">
+                    <span class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-800 group-hover:bg-brand-navy group-hover:text-brand-brightgold flex items-center justify-center shrink-0 transition-colors">
+                        <i class="fas fa-wrench text-sm"></i>
                     </span>
                     <div>
-                        <span class="block text-sm font-extrabold">Lodging, GPC &amp; SAP</span>
-                        <span class="block text-xs text-slate-500">Room Blocks, GPC ≤ $15K &amp; BPAs</span>
-                    </div>
-                </a>
-
-                <a href="#capabilities" class="drawer-nav-link flex items-center gap-3.5 p-3 rounded-2xl hover:bg-slate-50 text-brand-navy transition-colors group">
-                    <span class="w-10 h-10 rounded-xl bg-blue-50 text-brand-navy group-hover:bg-brand-navy group-hover:text-brand-brightgold flex items-center justify-center shrink-0 transition-colors">
-                        <i class="fas fa-bed text-sm"></i>
-                    </span>
-                    <div>
-                        <span class="block text-sm font-extrabold">Billeting &amp; Logistics</span>
-                        <span class="block text-xs text-slate-500">UTA/RSD, TDY Surge, Kitting &amp; Vetting</span>
+                        <span class="block text-sm font-extrabold">For Shop Owners</span>
+                        <span class="block text-xs text-slate-500">$950 Audit &amp; 90 Day Diversification Pilot</span>
                     </div>
                 </a>
 
@@ -277,8 +277,8 @@
                         <i class="fas fa-route text-sm"></i>
                     </span>
                     <div>
-                        <span class="block text-sm font-extrabold">Ordering Process</span>
-                        <span class="block text-xs text-slate-500">24-Hr Quote, Roster Sign-In &amp; WAWF</span>
+                        <span class="block text-sm font-extrabold">How Sourcing Works</span>
+                        <span class="block text-xs text-slate-500">RFQ Intake, Vetted Match &amp; Single PO</span>
                     </div>
                 </a>
 
@@ -288,7 +288,7 @@
                     </span>
                     <div>
                         <span class="block text-sm font-extrabold">Federal Vendor Profile</span>
-                        <span class="block text-xs text-slate-500">SAM.gov, NAICS 721110 &amp; Credentials</span>
+                        <span class="block text-xs text-slate-500">SAM.gov, CAGE 23WQ7 &amp; NAICS Matrix</span>
                     </div>
                 </a>
 
@@ -297,8 +297,8 @@
                         <i class="fas fa-paper-plane text-sm"></i>
                     </span>
                     <div>
-                        <span class="block text-sm font-extrabold">Lodging &amp; RFQ Desk</span>
-                        <span class="block text-xs text-slate-500">Submit Dates, Room Counts or SOW</span>
+                        <span class="block text-sm font-extrabold">RFQ &amp; Inquiry Desk</span>
+                        <span class="block text-xs text-slate-500">Send Specs, BOM, or Shop Info</span>
                     </div>
                 </a>
             </div>
@@ -306,12 +306,12 @@
 
         <!-- Drawer Footer Quick Actions -->
         <div class="p-5 bg-slate-50 border-t border-slate-200 space-y-2.5">
-            <a href="#contact" id="drawer-quote-cta" onclick="selectInquiry('a Government Workforce Lodging / Room-Block quote', 'Government Workforce Lodging & Billeting (NAICS 721110)')"
+            <a href="#contact" onclick="selectInquiry('open manufacturing capacity or an RFQ quote', 'Buyer RFQ: Injection Molding (125 to 400 Ton)')"
                class="drawer-nav-link block w-full text-center py-3 px-4 rounded-xl bg-brand-navy hover:bg-brand-blue text-white font-extrabold text-xs uppercase tracking-wider shadow-sm transition-all">
-                Request 24-Hr Lodging Quote
+                Send an RFQ (24-Hr Response)
             </a>
             <div class="grid grid-cols-2 gap-2">
-                <button type="button" onclick="copyText('MEG AND GREG GROUP, LLC | WOSB | CAGE: 23WQ7 | UEI: NHRHWGBQ2MV3 | NAICS: 721110', 'Copied CAGE & UEI credentials')"
+                <button type="button" onclick="copyText('MEG AND GREG GROUP, LLC | WOSB | CAGE: 23WQ7 | UEI: NHRHWGBQ2MV3', 'Copied CAGE & UEI credentials')"
                     class="cursor-pointer py-2.5 px-3 rounded-xl bg-white border border-slate-200 hover:border-brand-navy text-brand-navy text-xs font-bold transition-colors">
                     <i class="fas fa-copy mr-1 text-brand-blue"></i>Copy CAGE
                 </button>
@@ -328,31 +328,31 @@
         <div class="relative grid grid-cols-5 gap-1 text-center">
             <div id="mobile-nav-indicator" class="absolute top-0 bottom-0 left-0 w-1/5 rounded-xl bg-blue-50 border border-brand-blue/30 transition-transform duration-300 ease-out pointer-events-none opacity-0"></div>
 
-            <a href="#acquisition" data-nav-target="acquisition" data-nav-index="0" class="mobile-nav-link relative z-10 flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-500 active:scale-90 transition-all duration-150">
-                <i class="fas fa-hotel text-sm mb-0.5 transition-transform duration-200"></i>
-                <span class="text-[10px] font-bold tracking-tight">Lodging</span>
+            <a href="#capacity" data-nav-target="capacity" data-nav-index="0" class="mobile-nav-link relative z-10 flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-500 active:scale-90 transition-all duration-150">
+                <i class="fas fa-industry text-sm mb-0.5 transition-transform duration-200"></i>
+                <span class="text-[10px] font-bold tracking-tight">Capacity</span>
             </a>
-            <a href="#capabilities" data-nav-target="capabilities" data-nav-index="1" class="mobile-nav-link relative z-10 flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-500 active:scale-90 transition-all duration-150">
-                <i class="fas fa-bed text-sm mb-0.5 transition-transform duration-200"></i>
-                <span class="text-[10px] font-bold tracking-tight">Services</span>
+            <a href="#pcard-menu" data-nav-target="pcard-menu" data-nav-index="1" class="mobile-nav-link relative z-10 flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-500 active:scale-90 transition-all duration-150">
+                <i class="fas fa-credit-card text-sm mb-0.5 transition-transform duration-200"></i>
+                <span class="text-[10px] font-bold tracking-tight">P-Card</span>
             </a>
-            <a href="#process" data-nav-target="process" data-nav-index="2" class="mobile-nav-link relative z-10 flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-500 active:scale-90 transition-all duration-150">
-                <i class="fas fa-route text-sm mb-0.5 transition-transform duration-200"></i>
-                <span class="text-[10px] font-bold tracking-tight">Ordering</span>
+            <a href="#shop-programs" data-nav-target="shop-programs" data-nav-index="2" class="mobile-nav-link relative z-10 flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-500 active:scale-90 transition-all duration-150">
+                <i class="fas fa-wrench text-sm mb-0.5 transition-transform duration-200"></i>
+                <span class="text-[10px] font-bold tracking-tight">Shops</span>
             </a>
             <a href="#vendor-profile" data-nav-target="vendor-profile" data-nav-index="3" class="mobile-nav-link relative z-10 flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-500 active:scale-90 transition-all duration-150">
                 <i class="fas fa-id-card text-sm mb-0.5 transition-transform duration-200"></i>
-                <span class="text-[10px] font-bold tracking-tight">SAM / CAGE</span>
+                <span class="text-[10px] font-bold tracking-tight">CAGE</span>
             </a>
             <a href="#contact" data-nav-target="contact" data-nav-index="4" class="mobile-nav-link relative z-10 flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-500 active:scale-90 transition-all duration-150">
                 <i class="fas fa-paper-plane text-sm mb-0.5 transition-transform duration-200"></i>
-                <span class="text-[10px] font-bold tracking-tight">RFQ Desk</span>
+                <span class="text-[10px] font-bold tracking-tight">RFQ</span>
             </a>
         </div>
     </nav>
 
     <!-- =====================================================================
-         1. HERO SECTION + INTERACTIVE AGENCY REQUIREMENT SELECTOR
+         1. HERO SECTION: CLEAR TWO-DOOR SPLIT (BUYERS VS. SHOP OWNERS)
          ===================================================================== -->
     <section id="hero" class="pt-32 pb-12 md:pt-40 md:pb-16 bg-gradient-to-b from-slate-50 via-white to-white">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
@@ -363,36 +363,72 @@
                         <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
                         <span>SAM.gov Active WOSB</span>
                         <span class="text-slate-300">&bull;</span>
-                        <span>NAICS 721110 / PSC V231</span>
+                        <span>US 23 &amp; US 35 Ohio Corridor</span>
                         <span class="text-slate-300">&bull;</span>
-                        <span>GSA Per Diem &amp; GPC Ready</span>
+                        <span>CAGE 23WQ7</span>
                     </div>
 
-                    <h1 class="text-3xl sm:text-5xl lg:text-[3.15rem] font-black tracking-tight text-brand-navy leading-[1.12]">
-                        Open Manufacturing Capacity in South Central Ohio; <span class="text-brand-blue">One WOSB Point of Contact.</span>
+                    <h1 class="text-3xl sm:text-5xl lg:text-[3.1rem] font-black tracking-tight text-brand-navy leading-[1.12]">
+                        Open Manufacturing Capacity in South Central Ohio. <span class="text-brand-blue">One WOSB Point of Contact.</span>
                     </h1>
 
                     <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
-                        <strong>MEG AND GREG GROUP, LLC</strong> is an active Woman-Owned Small Business (WOSB) managing supplier vetting for ISO 9001 injection molding (125 to 400 ton), CNC machining, and kitting ready for commercial and defense POs.
-<br /> <br /> 
-<span class="text-brand-blue">For Buyers:</span> Need Parts or Open Capacity? Send an RFQ.<br /> 
-<span class="text-brand-blue">For Shop Owners:</span> Need New Contracts? View the Visibility Audit and 90 Day Pilot.
+                        <strong>MEG AND GREG GROUP, LLC</strong> connects commercial, aerospace, and defense buyers directly with vetted Ohio shop floors for ISO 9001 plastic injection molding (125 to 400 ton), CNC machining, kitting, and multi-dock warehousing, while helping local manufacturers win new contracts.
                     </p>
 
-                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
-                        <a href="#acquisition" class="text-center px-7 py-4 rounded-2xl bg-brand-navy hover:bg-brand-blue active:scale-[0.99] text-white font-bold text-sm sm:text-base transition-all shadow-lg shadow-brand-navy/15">
-                            Explore Lodging &amp; Acquisition Pathways
-                        </a>
-                        <a href="#contact" onclick="selectInquiry('a Government Workforce Lodging / Room-Block RFQ quote', 'Government Workforce Lodging & Billeting (NAICS 721110)')" class="text-center px-7 py-4 rounded-2xl bg-white hover:bg-slate-50 active:scale-[0.99] text-brand-navy font-bold text-sm sm:text-base border border-slate-300 transition-all">
-                            <i class="fas fa-hotel text-brand-blue mr-1.5"></i>Request a 24-Hr Lodging Quote
-                        </a>
+                    <!-- Clear Two-Door Split Cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <!-- Door 1: For Buyers & Primes -->
+                        <div class="rounded-2xl bg-white border-2 border-brand-navy p-5 shadow-md flex flex-col justify-between gap-4">
+                            <div>
+                                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-brand-navy text-brand-brightgold text-[10px] font-extrabold uppercase tracking-wider mb-2">
+                                    <i class="fas fa-boxes-stacked"></i> For Buyers &amp; Primes
+                                </span>
+                                <h2 class="text-base sm:text-lg font-extrabold text-brand-navy">Need Parts or Open Capacity?</h2>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
+                                    Source vetted ISO 9001 molding, CNC machining, kitting, and site walkthroughs through one WOSB invoice.
+                                </p>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <a href="#contact" onclick="selectInquiry('open domestic manufacturing capacity or a custom part quote', 'Buyer RFQ: Injection Molding (125 to 400 Ton)')"
+                                    class="flex-1 text-center px-4 py-2.5 rounded-xl bg-brand-navy hover:bg-brand-blue text-white font-bold text-xs sm:text-sm transition-all">
+                                    Send an RFQ
+                                </a>
+                                <a href="#capacity" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-brand-navy font-bold text-xs transition-all">
+                                    View Capacity
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Door 2: For Local Shop Owners -->
+                        <div class="rounded-2xl bg-slate-50 border border-slate-200 hover:border-brand-blue/50 p-5 shadow-sm flex flex-col justify-between gap-4 transition-all">
+                            <div>
+                                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-900 text-[10px] font-extrabold uppercase tracking-wider mb-2">
+                                    <i class="fas fa-wrench"></i> For Shop Owners
+                                </span>
+                                <h2 class="text-base sm:text-lg font-extrabold text-brand-navy">Need New Contracts?</h2>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
+                                    Fill open presses and spindles with our $950 Visibility Audit or 90 Day Supplier Diversification Pilot.
+                                </p>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <a href="#shop-programs"
+                                    class="flex-1 text-center px-4 py-2.5 rounded-xl bg-white border border-slate-300 hover:border-brand-navy text-brand-navy font-bold text-xs sm:text-sm transition-all">
+                                    View Shop Programs
+                                </a>
+                                <a href="#contact" onclick="selectInquiry('adding my shop to the vetted South Central Ohio capacity network', 'Shop Owner: Join Vetted Capacity Network')"
+                                    class="px-3.5 py-2.5 rounded-xl bg-slate-200/70 hover:bg-slate-200 text-brand-navy font-bold text-xs transition-all">
+                                    List Capacity
+                                </a>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Right Compact Contracting Officer Fast-Facts Card -->
+                <!-- Right Compact Buyer / Contracting Officer Fast-Facts Card -->
                 <div class="lg:col-span-4 rounded-3xl bg-brand-navy text-white p-5 sm:p-6 shadow-xl border border-white/10 space-y-4">
                     <div class="flex items-center justify-between border-b border-white/10 pb-3">
-                        <span class="text-[11px] font-extrabold uppercase tracking-widest text-brand-brightgold">KO Quick Reference</span>
+                        <span class="text-[11px] font-extrabold uppercase tracking-widest text-brand-brightgold">Buyer Quick Reference</span>
                         <span class="px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 text-[10px] font-extrabold uppercase">SAM Active</span>
                     </div>
 
@@ -406,26 +442,26 @@
                             <dd class="font-extrabold text-white tracking-wider">NHRHWGBQ2MV3</dd>
                         </div>
                         <div class="flex items-center justify-between gap-2">
-                            <dt class="text-slate-400 font-semibold">Lodging NAICS / PSC</dt>
-                            <dd class="font-extrabold text-brand-brightgold">721110 / V231</dd>
-                        </div>
-                        <div class="flex items-center justify-between gap-2">
                             <dt class="text-slate-400 font-semibold">Socioeconomic</dt>
-                            <dd class="font-bold text-white">WOSB (Small Business)</dd>
+                            <dd class="font-extrabold text-brand-brightgold">WOSB (Small Business)</dd>
                         </div>
                         <div class="flex items-center justify-between gap-2">
-                            <dt class="text-slate-400 font-semibold">Payment / Billing</dt>
-                            <dd class="font-bold text-emerald-300">GPC ($15K) &bull; WAWF / PIEE</dd>
+                            <dt class="text-slate-400 font-semibold">Core Ohio Capacity</dt>
+                            <dd class="font-bold text-white text-right">125 to 400T Molding &amp; CNC</dd>
                         </div>
                         <div class="flex items-center justify-between gap-2">
-                            <dt class="text-slate-400 font-semibold">Lodging Standards</dt>
-                            <dd class="font-semibold text-slate-200">GSA Per Diem &bull; FEMA / ADA</dd>
+                            <dt class="text-slate-400 font-semibold">Quality Standards</dt>
+                            <dd class="font-bold text-emerald-300 text-right">ISO 9001 &bull; Buy American</dd>
+                        </div>
+                        <div class="flex items-center justify-between gap-2">
+                            <dt class="text-slate-400 font-semibold">Payment &amp; Billing</dt>
+                            <dd class="font-semibold text-slate-200 text-right">PO, GPC ($15K), Stripe, WAWF</dd>
                         </div>
                     </dl>
 
                     <div class="pt-2 border-t border-white/10 grid grid-cols-2 gap-2">
                         <a href="#vendor-profile" class="text-center py-2 px-3 rounded-xl bg-white/10 hover:bg-white/20 text-[11px] font-bold text-white transition-colors">
-                            Full NAICS List
+                            NAICS Matrix
                         </a>
                         <button type="button" onclick="window.print()" class="cursor-pointer py-2 px-3 rounded-xl bg-brand-gold hover:bg-brand-brightgold text-brand-navy text-[11px] font-extrabold transition-colors">
                             <i class="fas fa-print mr-1"></i>Print Profile
@@ -433,96 +469,160 @@
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <!-- Interactive Agency Priority Explorer -->
-            <div class="mt-8 md:mt-10 rounded-3xl bg-white border border-slate-200/90 shadow-lg shadow-slate-200/40 p-4 sm:p-6">
-                <div class="flex items-center justify-between gap-2 mb-3.5">
-                    <p class="text-xs font-extrabold uppercase tracking-wider text-brand-blue">
-                        <i class="fas fa-sliders-h mr-1.5"></i>Select Your Agency Requirement
+    <!-- =====================================================================
+         2. OPEN DOMESTIC MANUFACTURING CAPACITY (FOR BUYERS & PRIMES)
+         ===================================================================== -->
+    <section id="capacity" class="py-12 md:py-20 bg-slate-50 border-y border-slate-200/70 transition-colors">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8 md:mb-10">
+                <div class="max-w-3xl">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-brand-blue">For Commercial, Aerospace &amp; Defense Buyers</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-1 mb-2">Vetted Domestic Capacity Ready to Run</h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        We walk these shop floors in person across Ross, Pike, Pickaway, Fayette, and Fairfield counties. Instead of managing five small vendors, you get one accountable WOSB partner from RFQ through delivery.
                     </p>
-                    <span class="text-[11px] font-medium text-slate-400 hidden sm:inline">Select a mission area to preview deliverables, NAICS &amp; acquisition speed</span>
                 </div>
+                <a href="#contact" onclick="selectInquiry('a multi-process or custom manufacturing RFQ quote', 'Buyer RFQ: Multi-Shop Coordination & Sourcing')"
+                    class="shrink-0 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-brand-navy hover:bg-brand-blue text-white text-xs sm:text-sm font-bold shadow-sm transition-all">
+                    <span>Submit Print or BOM</span>
+                    <i class="fas fa-arrow-right text-xs text-brand-brightgold"></i>
+                </a>
+            </div>
 
-                <div role="tablist" aria-label="Agency Requirement Focus" class="grid grid-cols-2 lg:grid-cols-4 gap-2 mb-4">
-                    <button type="button" role="tab" aria-selected="true" data-pillar="lodging"
-                        class="pillar-tab cursor-pointer text-left p-3 rounded-2xl border-2 border-brand-navy bg-blue-50/70 text-brand-navy transition-all active:scale-[0.98]">
-                        <div class="flex items-center justify-between mb-1">
-                            <i class="fas fa-hotel text-brand-navy text-sm"></i>
-                            <span class="pillar-dot w-2 h-2 rounded-full bg-brand-navy"></span>
+            <!-- 4 Core Capacity Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+                <!-- Capacity 1: ISO 9001 Plastic Injection Molding -->
+                <div class="rounded-2xl bg-white border border-slate-200 hover:border-brand-navy/40 p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200 text-[11px] font-extrabold uppercase tracking-wider">Open Q1 Press Hours</span>
+                            <span class="text-xs font-bold text-slate-400">Pike County &bull; US 23</span>
                         </div>
-                        <p class="text-xs sm:text-sm font-bold leading-snug">Workforce Lodging &amp; Billeting</p>
-                    </button>
-
-                    <button type="button" role="tab" aria-selected="false" data-pillar="micropurchase"
-                        class="pillar-tab cursor-pointer text-left p-3 rounded-2xl border border-slate-200 bg-slate-50/60 hover:bg-slate-50 text-slate-700 transition-all active:scale-[0.98]">
-                        <div class="flex items-center justify-between mb-1">
-                            <i class="fas fa-credit-card text-slate-400 text-sm"></i>
-                            <span class="pillar-dot w-2 h-2 rounded-full bg-transparent"></span>
-                        </div>
-                        <p class="text-xs sm:text-sm font-bold leading-snug">Micro-Purchase (GPC)</p>
-                    </button>
-
-                    <button type="button" role="tab" aria-selected="false" data-pillar="kitting"
-                        class="pillar-tab cursor-pointer text-left p-3 rounded-2xl border border-slate-200 bg-slate-50/60 hover:bg-slate-50 text-slate-700 transition-all active:scale-[0.98]">
-                        <div class="flex items-center justify-between mb-1">
-                            <i class="fas fa-boxes-stacked text-slate-400 text-sm"></i>
-                            <span class="pillar-dot w-2 h-2 rounded-full bg-transparent"></span>
-                        </div>
-                        <p class="text-xs sm:text-sm font-bold leading-snug">Kitting &amp; SKU Consolidation</p>
-                    </button>
-
-                    <button type="button" role="tab" aria-selected="false" data-pillar="vetting"
-                        class="pillar-tab cursor-pointer text-left p-3 rounded-2xl border border-slate-200 bg-slate-50/60 hover:bg-slate-50 text-slate-700 transition-all active:scale-[0.98]">
-                        <div class="flex items-center justify-between mb-1">
-                            <i class="fas fa-clipboard-check text-slate-400 text-sm"></i>
-                            <span class="pillar-dot w-2 h-2 rounded-full bg-transparent"></span>
-                        </div>
-                        <p class="text-xs sm:text-sm font-bold leading-snug">Research &amp; Site Vetting</p>
-                    </button>
-                </div>
-
-                <div id="pillar-panel" class="rounded-2xl bg-slate-50 border border-slate-200/70 p-4 sm:p-5 transition-all duration-200">
-                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-                        <div class="space-y-1.5 max-w-2xl">
-                            <div class="flex flex-wrap items-center gap-2">
-                                <span id="pillar-badge" class="px-2.5 py-0.5 rounded-md bg-brand-navy text-brand-brightgold text-[11px] font-extrabold">NAICS 721110 &bull; PSC V231 &bull; WOSB</span>
-                                <span id="pillar-metric" class="text-xs font-semibold text-slate-500">GSA Per Diem Compliant &bull; FEMA Fire &amp; ADA Verified &bull; Zero Member Deposits</span>
+                        <div class="flex items-center gap-3 mb-2">
+                            <div class="w-10 h-10 rounded-xl bg-brand-navy text-brand-brightgold flex items-center justify-center shrink-0">
+                                <i class="fas fa-cubes"></i>
                             </div>
-                            <h2 id="pillar-heading" class="text-base sm:text-lg font-extrabold text-brand-navy">
-                                Turnkey Room Blocks for Drill Weekends, Training Rotations &amp; Mobilizations
-                            </h2>
-                            <p id="pillar-desc" class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                                We source, contract, and manage compliant lodging blocks within your required base or site mileage radius. From 10-room TDY training classes to 100+ room National Guard UTA/RSD drill weekends, we handle roster sign-in sheets, shift changes, and single-invoice WAWF or GPC billing.
-                            </p>
+                            <h3 class="text-lg sm:text-xl font-extrabold text-brand-navy">ISO 9001 Plastic Injection Molding</h3>
                         </div>
-
-                        <div class="shrink-0">
-                            <a id="pillar-cta" href="#contact" onclick="selectInquiry('a Government Workforce Lodging / Room-Block RFQ quote', 'Government Workforce Lodging & Billeting (NAICS 721110)')"
-                               class="w-full md:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-brand-navy hover:bg-brand-blue active:scale-[0.98] text-white text-xs sm:text-sm font-bold transition-all whitespace-nowrap">
-                                <span id="pillar-cta-text">Request 24-Hr Lodging Quote</span>
-                                <i class="fas fa-arrow-right text-xs text-brand-brightgold"></i>
-                            </a>
-                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            Active press capacity ranging from <strong>125 to 400 tons</strong> in an ISO 9001 certified Ohio facility. Ideal for reshoring projects, industrial housings, automotive Tier 2 runs, and defense sub-components.
+                        </p>
+                        <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 border-t border-slate-100 pt-3.5 mb-5">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i><span>125 to 400 ton molding presses with open shift capacity</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i><span>ISO 9001 quality management and domestic traceability</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i><span>On-site kitting and multi-dock warehouse staging available</span></li>
+                        </ul>
                     </div>
+                    <a href="#contact" onclick="selectInquiry('open 125 to 400 ton ISO 9001 injection molding capacity', 'Buyer RFQ: Injection Molding (125 to 400 Ton)')"
+                        class="block text-center py-3 px-4 rounded-xl bg-slate-50 hover:bg-brand-navy text-brand-navy hover:text-white border border-slate-200 hover:border-brand-navy font-bold text-xs sm:text-sm transition-colors">
+                        Quote Injection Molding Capacity &rarr;
+                    </a>
+                </div>
+
+                <!-- Capacity 2: Precision CNC Machining & Metal Fab -->
+                <div class="rounded-2xl bg-white border border-slate-200 hover:border-brand-navy/40 p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-brand-navy border border-brand-blue/25 text-[11px] font-extrabold uppercase tracking-wider">Vetted Local Floors</span>
+                            <span class="text-xs font-bold text-slate-400">Ross &amp; Corridor Counties</span>
+                        </div>
+                        <div class="flex items-center gap-3 mb-2">
+                            <div class="w-10 h-10 rounded-xl bg-blue-50 text-brand-navy flex items-center justify-center shrink-0">
+                                <i class="fas fa-gears"></i>
+                            </div>
+                            <h3 class="text-lg sm:text-xl font-extrabold text-brand-navy">CNC Machining &amp; Fabrication</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            Direct access to experienced South Central Ohio machine shops and fabricators capable of tight-tolerance turning, milling, tooling, and custom metal fabrication without broker markups.
+                        </p>
+                        <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 border-t border-slate-100 pt-3.5 mb-5">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i><span>CNC turning, milling, fixtures, and custom metal parts</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i><span>Prototyping, short-run overflow, and repeat production</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i><span>Domestic materials aligned with Buy American requirements</span></li>
+                        </ul>
+                    </div>
+                    <a href="#contact" onclick="selectInquiry('CNC machining or metal fabrication capacity in South Central Ohio', 'Buyer RFQ: CNC Machining & Fabrication')"
+                        class="block text-center py-3 px-4 rounded-xl bg-slate-50 hover:bg-brand-navy text-brand-navy hover:text-white border border-slate-200 hover:border-brand-navy font-bold text-xs sm:text-sm transition-colors">
+                        Quote CNC &amp; Fabrication &rarr;
+                    </a>
+                </div>
+
+                <!-- Capacity 3: Kitting, SKU Consolidation & Warehousing -->
+                <div class="rounded-2xl bg-white border border-slate-200 hover:border-brand-navy/40 p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-900 border border-amber-200 text-[11px] font-extrabold uppercase tracking-wider">Single-SKU Fulfillment</span>
+                            <span class="text-xs font-bold text-slate-400">GPC &amp; WAWF Ready</span>
+                        </div>
+                        <div class="flex items-center gap-3 mb-2">
+                            <div class="w-10 h-10 rounded-xl bg-brand-navy text-brand-brightgold flex items-center justify-center shrink-0">
+                                <i class="fas fa-boxes-stacked"></i>
+                            </div>
+                            <h3 class="text-lg sm:text-xl font-extrabold text-brand-navy">Kitting, Assembly &amp; Multi-Dock Staging</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            Stop juggling 15 vendor POs and partial deliveries. We consolidate multi-vendor hardware, molded parts, machined components, and consumables into ready-to-issue kits on one WOSB invoice.
+                        </p>
+                        <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 border-t border-slate-100 pt-3.5 mb-5">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i><span>Hardware bagging, barcoding, and protective kit packaging</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i><span>MIL-STD-129 and MIL-STD-2073 defense packaging support</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i><span>Multi-dock regional warehousing along US 23 and US 35</span></li>
+                        </ul>
+                    </div>
+                    <a href="#contact" onclick="selectInquiry('kitting, SKU consolidation, or regional warehouse staging', 'Buyer RFQ: Kitting, Packaging & Warehousing')"
+                        class="block text-center py-3 px-4 rounded-xl bg-slate-50 hover:bg-brand-navy text-brand-navy hover:text-white border border-slate-200 hover:border-brand-navy font-bold text-xs sm:text-sm transition-colors">
+                        Quote Kitting &amp; Staging &rarr;
+                    </a>
+                </div>
+
+                <!-- Capacity 4: Supplier Vetting & FAR Part 10 Market Research -->
+                <div class="rounded-2xl bg-white border border-slate-200 hover:border-brand-navy/40 p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 border border-slate-200 text-[11px] font-extrabold uppercase tracking-wider">Boots on the Ground</span>
+                            <span class="text-xs font-bold text-slate-400">72-Hr to 5-Day Delivery</span>
+                        </div>
+                        <div class="flex items-center gap-3 mb-2">
+                            <div class="w-10 h-10 rounded-xl bg-blue-50 text-brand-navy flex items-center justify-center shrink-0">
+                                <i class="fas fa-clipboard-check"></i>
+                            </div>
+                            <h3 class="text-lg sm:text-xl font-extrabold text-brand-navy">Site Walkthroughs &amp; Market Research</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            Need physical verification before issuing a PO? We conduct on-site Midwest facility walkthroughs and FAR Part 10 supplier sourcing sprints with photo-backed compliance briefs.
+                        </p>
+                        <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 border-t border-slate-100 pt-3.5 mb-5">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i><span>In-person equipment, press/CNC, and quality floor verification</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i><span>Buy American, Berry Amendment, and NDAA Sec. 889 screening</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i><span>Orderable directly via P-Card or Stripe below</span></li>
+                        </ul>
+                    </div>
+                    <a href="#pcard-menu"
+                        class="block text-center py-3 px-4 rounded-xl bg-slate-50 hover:bg-brand-navy text-brand-navy hover:text-white border border-slate-200 hover:border-brand-navy font-bold text-xs sm:text-sm transition-colors">
+                        View Flat-Rate Vetting Menu &rarr;
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- =====================================================================
-         2. FLAT-RATE P-CARD MICRO-PURCHASE MENU (DIRECT STRIPE CHECKOUT)
+         3. FLAT-RATE P-CARD & INSTANT CHECKOUT MENU (LIVE STRIPE LINKS)
          ===================================================================== -->
-    <section id="pcard-menu" class="py-12 md:py-20 bg-white border-t border-slate-200/70 transition-colors">
+    <section id="pcard-menu" class="py-12 md:py-20 bg-white transition-colors">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
             <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8 md:mb-10">
                 <div class="max-w-3xl">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-extrabold uppercase tracking-wider mb-2">
                         <i class="fas fa-credit-card text-emerald-600"></i>
-                        <span>GSA SmartPay (Visa / Mastercard) &bull; No Formal Solicitation Required</span>
+                        <span>GSA SmartPay &amp; Corporate Card Ready &bull; Fixed-Price Services</span>
                     </div>
-                    <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-1 mb-2">Flat-Rate P-Card Micro-Purchase Menu</h2>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-1 mb-2">Flat-Rate P-Card &amp; Buyer Menu</h2>
                     <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                        Pre-scoped, fixed-price services structured cleanly under the <strong>$2,500 SCLS</strong> and <strong>$15,000 federal micro-purchase</strong> thresholds. Cardholders and prime buyers can order directly via Stripe with itemized receipts and WOSB credit.
+                        Pre-scoped, fixed-price audits, walkthroughs, and sourcing sprints structured cleanly under federal micro-purchase thresholds. Order directly via Stripe with an immediate itemized PDF receipt and WOSB credit.
                     </p>
                 </div>
                 <div class="shrink-0 flex flex-wrap items-center gap-2 text-xs font-bold text-slate-600">
@@ -542,24 +642,24 @@
                         <h3 class="text-lg font-extrabold text-brand-navy">Supplier Readiness &amp; Visibility Audit</h3>
                         <div class="my-3 flex items-baseline gap-2">
                             <span class="text-3xl font-black text-brand-navy">$950</span>
-                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Flat Fee &bull; P-Card Ready</span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Flat Fee &bull; Card Ready</span>
                         </div>
                         <p class="text-sm text-slate-600 mb-5">
-                            Pre-vetting audit for a prospective small-business vendor or domestic shop to flag compliance, certification, and RFQ documentation gaps before onboarding.
+                            Fast pre-vetting and buyer readiness audit for a domestic shop or prospective vendor to flag certification, capability statement, and RFQ documentation gaps.
                         </p>
                         <ul class="space-y-2 text-xs sm:text-sm text-slate-700 border-t border-slate-200/80 pt-4 mb-6">
-                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>60-second buyer vetting &amp; digital capability review</span></li>
-                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>ISO/AS9100, SAM.gov &amp; Sec. 889 compliance check</span></li>
-                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Written readiness scorecard &amp; gap remediation brief</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>60-second buyer vetting and digital capability review</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>ISO/AS9100, SAM.gov, and Sec. 889 compliance check</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Written readiness scorecard and gap remediation brief</span></li>
                         </ul>
                     </div>
                     <div class="space-y-2">
                         <button type="button" onclick="openPcardCheckout('audit')"
                             class="cursor-pointer w-full py-3.5 px-5 rounded-xl bg-brand-navy hover:bg-brand-blue active:scale-[0.99] text-white font-bold text-sm transition-all shadow-sm flex items-center justify-center gap-2">
                             <i class="fas fa-lock text-xs text-brand-brightgold"></i>
-                            <span>Order with P-Card ($950)</span>
+                            <span>Order Now ($950)</span>
                         </button>
-                        <a href="#contact" onclick="selectInquiry('a written quote for the $950 Supplier Readiness & Visibility Audit (P-Card)', 'GPC Micro-Purchase (Up to $15,000)')"
+                        <a href="#contact" onclick="selectInquiry('a written quote for the $950 Supplier Readiness & Visibility Audit', 'P-Card / Fixed-Price Audit or Research')"
                             class="block text-center py-2 text-xs font-bold text-slate-500 hover:text-brand-navy transition-colors">
                             Need a written quote first? Request here &rarr;
                         </a>
@@ -576,14 +676,14 @@
                         <h3 class="text-lg font-extrabold text-brand-navy">Local Supplier Vetting &amp; Site Walkthrough</h3>
                         <div class="my-3 flex items-baseline gap-2">
                             <span class="text-3xl font-black text-brand-navy">$1,250</span>
-                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Flat Fee &bull; P-Card Ready</span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Flat Fee &bull; Card Ready</span>
                         </div>
                         <p class="text-sm text-slate-600 mb-5">
-                            On-site physical verification of an Ohio Valley or regional shop or lodging property—confirming real equipment, active floor capacity, and facility standards.
+                            On-site physical verification of an Ohio Valley or regional shop, confirming real equipment, active floor capacity, and quality standards before you award work.
                         </p>
                         <ul class="space-y-2 text-xs sm:text-sm text-slate-700 border-t border-slate-100 pt-4 mb-6">
-                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>In-person facility walkthrough &amp; leadership interview</span></li>
-                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Equipment, press/CNC capacity &amp; quality-floor check</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>In-person facility walkthrough and leadership interview</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Equipment, press/CNC capacity, and quality-floor check</span></li>
                             <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Photo-backed verification report delivered in 72 hours</span></li>
                         </ul>
                     </div>
@@ -591,9 +691,9 @@
                         <button type="button" onclick="openPcardCheckout('walkthrough')"
                             class="cursor-pointer w-full py-3.5 px-5 rounded-xl bg-brand-gold hover:bg-brand-brightgold active:scale-[0.99] text-brand-navy font-extrabold text-sm transition-all shadow-sm flex items-center justify-center gap-2">
                             <i class="fas fa-lock text-xs"></i>
-                            <span>Order with P-Card ($1,250)</span>
+                            <span>Order Now ($1,250)</span>
                         </button>
-                        <a href="#contact" onclick="selectInquiry('a written quote for the $1,250 Local Supplier Vetting & Site Walkthrough (P-Card)', 'Site Walkthroughs & Facility Vetting')"
+                        <a href="#contact" onclick="selectInquiry('a written quote for the $1,250 Local Supplier Vetting & Site Walkthrough', 'P-Card / Fixed-Price Audit or Research')"
                             class="block text-center py-2 text-xs font-bold text-slate-500 hover:text-brand-navy transition-colors">
                             Need a written quote first? Request here &rarr;
                         </a>
@@ -610,14 +710,14 @@
                         <h3 class="text-lg font-extrabold text-brand-navy">Regional Market Research Sprint</h3>
                         <div class="my-3 flex items-baseline gap-2">
                             <span class="text-3xl font-black text-brand-navy">$2,100</span>
-                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Flat Fee &bull; P-Card Ready</span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Flat Fee &bull; Card Ready</span>
                         </div>
                         <p class="text-sm text-slate-600 mb-5">
-                            Targeted FAR Part 10 supplier sourcing delivering a vetted shortlist of 5 to 10 capable Ohio Valley / Midwest shops for a specific part, material, or obsolescence gap.
+                            Targeted FAR Part 10 supplier sourcing delivering a vetted shortlist of 5 to 10 capable Ohio Valley and Midwest shops for a specific part, material, or obsolescence gap.
                         </p>
                         <ul class="space-y-2 text-xs sm:text-sm text-slate-700 border-t border-slate-200/80 pt-4 mb-6">
-                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>5–10 vetted domestic shops with direct RFQ contacts</span></li>
-                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Buy American, Berry Amendment &amp; Sec. 889 screening</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>5 to 10 vetted domestic shops with direct RFQ contacts</span></li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Buy American, Berry Amendment, and Sec. 889 screening</span></li>
                             <li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i><span>Audit-ready FAR Part 10 summary sheet for contract file</span></li>
                         </ul>
                     </div>
@@ -625,373 +725,122 @@
                         <button type="button" onclick="openPcardCheckout('research')"
                             class="cursor-pointer w-full py-3.5 px-5 rounded-xl bg-brand-navy hover:bg-brand-blue active:scale-[0.99] text-white font-bold text-sm transition-all shadow-sm flex items-center justify-center gap-2">
                             <i class="fas fa-lock text-xs text-brand-brightgold"></i>
-                            <span>Order with P-Card ($2,100)</span>
+                            <span>Order Now ($2,100)</span>
                         </button>
-                        <a href="#contact" onclick="selectInquiry('a written quote for the $2,100 Regional Market Research Sprint (P-Card)', 'Consulting & Market Research')"
+                        <a href="#contact" onclick="selectInquiry('a written quote for the $2,100 Regional Market Research Sprint', 'P-Card / Fixed-Price Audit or Research')"
                             class="block text-center py-2 text-xs font-bold text-slate-500 hover:text-brand-navy transition-colors">
                             Need a written quote first? Request here &rarr;
                         </a>
                     </div>
                 </div>
             </div>
-
-            <!-- Bottom P-Card Assurance Strip -->
-            <div class="mt-6 p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-600">
-                <div class="flex flex-wrap items-center gap-x-4 gap-y-1.5 font-semibold">
-                    <span class="text-brand-navy font-extrabold"><i class="fas fa-credit-card text-brand-blue mr-1.5"></i>GSA SmartPay Accepted via Stripe</span>
-                    <span class="hidden sm:inline text-slate-300">|</span>
-                    <span>CAGE: <strong class="text-brand-navy">23WQ7</strong></span>
-                    <span class="hidden sm:inline text-slate-300">|</span>
-                    <span>UEI: <strong class="text-brand-navy">NHRHWGBQ2MV3</strong></span>
-                    <span class="hidden sm:inline text-slate-300">|</span>
-                    <span>WOSB Small-Business Credit</span>
-                </div>
-                <span class="text-[11px] font-bold text-emerald-700 shrink-0"><i class="fas fa-check-circle mr-1"></i>Immediate PDF Receipt Issued</span>
-            </div>
         </div>
     </section>
 
     <!-- =====================================================================
-         2B. ACQUISITION PATHWAYS & WORKFORCE LODGING OFFERINGS
+         4. FOR LOCAL SHOP OWNERS (SUPPLIER DIVERSIFICATION PROGRAMS)
          ===================================================================== -->
-    <section id="acquisition" class="py-12 md:py-24 bg-slate-50 border-y border-slate-200/70 transition-colors">
+    <section id="shop-programs" class="py-12 md:py-20 bg-slate-50 border-y border-slate-200/70 transition-colors">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="max-w-3xl mb-6 md:mb-12">
-                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-blue">Streamlined Federal Buying</span>
-                <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-1 mb-2">Built for Fast Lodging Blocks, Micro-Purchases &amp; BPAs</h2>
-                <p class="text-slate-600 text-sm sm:text-lg mb-5">Toggle between <strong>GPC Micro-Purchase (≤ $15,000)</strong> and <strong>Simplified Acquisition (SAP / BPA)</strong> to view ready-to-order agency scopes.</p>
-
-                <!-- Segmented Acquisition Mode Control -->
-                <div class="grid grid-cols-2 sm:inline-flex items-center bg-slate-200/80 p-1 rounded-2xl w-full sm:w-auto mb-3 md:mb-0">
-                    <button type="button" id="label-gpc" class="cursor-pointer px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-brand-navy shadow-sm transition-all active:scale-95">
-                        Micro-Purchase (GPC &le; $15K)
-                    </button>
-                    <button type="button" id="label-sap" class="cursor-pointer px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 transition-all active:scale-95">
-                        Simplified Acquisition (SAP / BPA)
-                    </button>
-                    <input type="checkbox" id="acquisition-switch" class="sr-only">
-                </div>
-
-                <!-- Mobile Tier Switcher Tabs -->
-                <div role="tablist" aria-label="Acquisition Offering Selector" class="grid md:hidden grid-cols-3 gap-1.5 mt-3 bg-slate-200/80 p-1 rounded-2xl">
-                    <button type="button" data-tier="0" class="tier-tab cursor-pointer py-2 px-2 rounded-xl text-[11px] font-extrabold bg-brand-navy text-white shadow-sm transition-all active:scale-95">
-                        Lodging
-                    </button>
-                    <button type="button" data-tier="1" class="tier-tab cursor-pointer py-2 px-2 rounded-xl text-[11px] font-bold text-slate-600 transition-all active:scale-95">
-                        Kitting
-                    </button>
-                    <button type="button" data-tier="2" class="tier-tab cursor-pointer py-2 px-2 rounded-xl text-[11px] font-bold text-slate-600 transition-all active:scale-95">
-                        Vetting
-                    </button>
-                </div>
+            <div class="max-w-3xl mb-8 md:mb-10">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-700">For Ohio &amp; Midwest Shop Owners</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-1 mb-2">Fill Open Spindles &amp; Presses Beyond Legacy Auto</h2>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Great family-owned shops rarely have a full-time business development team chasing aerospace, defense, and commercial OEM buyers. We help you get buyer-ready and put your open capacity in front of real procurement teams.
+                </p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 items-stretch">
-                <!-- Offering 1 (Featured): Government Workforce Lodging & Billeting -->
-                <div data-tier-card="0" class="tier-card flex rounded-2xl bg-white border-2 border-brand-navy p-6 sm:p-7 flex-col justify-between shadow-lg relative">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+                <!-- Program 1: Manufacturing Visibility Audit -->
+                <div class="rounded-3xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm flex flex-col justify-between">
                     <div>
-                        <div class="inline-block self-start px-3 py-1 rounded-lg bg-brand-navy text-brand-brightgold text-[11px] font-extrabold uppercase tracking-wider mb-3 mode-badge">
-                            NAICS 721110 &bull; PSC V231
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-lg bg-blue-50 text-brand-navy border border-brand-blue/25 text-[11px] font-extrabold uppercase tracking-wider">Step 1 &bull; Fast Diagnostic</span>
+                            <span class="text-xs font-bold text-slate-500">3-Day Turnaround</span>
                         </div>
-                        <h3 class="text-lg font-extrabold text-brand-navy">Workforce Lodging &amp; Billeting</h3>
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-brand-navy">Manufacturing Visibility Audit</h3>
                         <div class="my-3 flex items-baseline gap-2">
-                            <span class="text-2xl sm:text-3xl font-black text-brand-navy mode-price">Up to $15K</span>
-                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mode-cadence">Short-Term TDY / GPC Block</span>
+                            <span class="text-3xl font-black text-brand-navy">$950</span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">One-Time Flat Fee</span>
                         </div>
-                        <p class="text-slate-600 text-sm mb-5 mode-sub">Rapidly deployable hotel room blocks for short-term training classes, agency site teams, and emergency mobilizations—billed cleanly on one GPC receipt.</p>
-                        <ul class="space-y-2.5 text-sm text-slate-600 border-t border-slate-100 pt-5 mb-6 mode-list">
-                            <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-blue mt-1"></i><span>At or below GSA Per Diem rates with tax-exemption handling</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-blue mt-1"></i><span>FEMA National Master List fire safety &amp; ADA compliance verified</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-blue mt-1"></i><span>Zero personal credit card deposits required from travelers</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-blue mt-1"></i><span>Signed roster reconciliation &amp; single itemized WOSB invoice</span></li>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                            Before you spend thousands on marketing or certifications, we grade your shop the exact way a prime buyer or Contracting Officer does in their first 60 seconds.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-700 border-t border-slate-100 pt-4 mb-6">
+                            <li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-brand-blue mt-0.5"></i><span>Full review of your website, equipment list, and buyer positioning</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-brand-blue mt-0.5"></i><span>SAM.gov, NAICS, CAGE, and quality certification gap check</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-brand-blue mt-0.5"></i><span>Actionable 90-day roadmap to start winning commercial and defense RFQs</span></li>
                         </ul>
                     </div>
-                    <a href="#contact" onclick="selectInquiry('Government Workforce Lodging & Billeting room-block pricing', 'Government Workforce Lodging & Billeting (NAICS 721110)')" class="block text-center py-3.5 px-5 rounded-xl bg-brand-navy hover:bg-brand-blue text-white font-bold text-sm transition-colors shadow-sm">
-                        Quote a Lodging Block
-                    </a>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <button type="button" onclick="openPcardCheckout('audit')"
+                            class="cursor-pointer py-3 px-4 rounded-xl bg-brand-navy hover:bg-brand-blue text-white font-bold text-xs sm:text-sm transition-all">
+                            Book Audit ($950)
+                        </button>
+                        <a href="#contact" onclick="selectInquiry('the $950 Manufacturing Visibility Audit for our shop', 'Shop Owner: $950 Visibility Audit')"
+                            class="text-center py-3 px-4 rounded-xl border border-slate-300 hover:border-brand-navy text-brand-navy font-bold text-xs sm:text-sm transition-all">
+                            Ask a Question
+                        </a>
+                    </div>
                 </div>
 
-                <!-- Offering 2: Kitting, SKU Consolidation & Rapid Supply Fulfillment -->
-                <div data-tier-card="1" class="tier-card hidden md:flex rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 flex-col justify-between shadow-sm">
+                <!-- Program 2: 90-Day Supplier Diversification Pilot -->
+                <div class="rounded-3xl bg-brand-navy text-white p-6 sm:p-8 shadow-xl border border-white/10 flex flex-col justify-between">
                     <div>
-                        <div class="inline-block self-start px-3 py-1 rounded-lg bg-blue-50 text-brand-navy border border-brand-blue/25 text-[11px] font-extrabold uppercase tracking-wider mb-3 mode-badge">
-                            GPC Ready &bull; FAR 13.2
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-lg bg-brand-gold text-brand-navy text-[11px] font-extrabold uppercase tracking-wider">Flagship Program</span>
+                            <span class="text-xs font-bold text-slate-300">90-Day Engagement</span>
                         </div>
-                        <h3 class="text-lg font-extrabold text-brand-navy">Kitting &amp; SKU Consolidation</h3>
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-white">90 Day Supplier Diversification Pilot</h3>
                         <div class="my-3 flex items-baseline gap-2">
-                            <span class="text-2xl sm:text-3xl font-black text-brand-navy mode-price">Up to $15K</span>
-                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mode-cadence">P-Card / Micro-Purchase</span>
+                            <span class="text-3xl font-black text-brand-brightgold">$3,600</span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-300">90-Day Fixed Pilot</span>
                         </div>
-                        <p class="text-slate-600 text-sm mb-5 mode-sub">Eliminate 15 separate vendor receipts. We source, inspect, bag, label, and deliver multi-vendor hardware, tools, or field supplies as a single consolidated SKU.</p>
-                        <ul class="space-y-2.5 text-sm text-slate-600 border-t border-slate-100 pt-5 mb-6 mode-list">
-                            <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-blue mt-1"></i><span>Multi-vendor procurement consolidated onto one itemized invoice</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-blue mt-1"></i><span>Hardware bagging, protective foam cases &amp; barcoded kit labeling</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-blue mt-1"></i><span>MIL-STD-129 / MIL-STD-2073 unit packaging &amp; CoC documentation</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-blue mt-1"></i><span>NAICS 488991, 561910 &amp; 339999 &bull; Berry/NDAA compliant</span></li>
+                        <p class="text-sm text-slate-200 leading-relaxed mb-5">
+                            Built for Ohio machine shops, molders, and fabricators ready to break out of single-customer dependency and build a real pipeline into defense, aerospace, and industrial OEMs.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-200 border-t border-white/10 pt-4 mb-6">
+                            <li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-brand-brightgold mt-0.5"></i><span>Buyer-ready Capability Statement and machine capacity sheet</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-brand-brightgold mt-0.5"></i><span>Targeted buyer outreach and prime portal registration support</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-brand-brightgold mt-0.5"></i><span>Priority placement inside our vetted WOSB sourcing network</span></li>
                         </ul>
                     </div>
-                    <a href="#contact" onclick="selectInquiry('Kitting & SKU Consolidation for our agency requirement', 'Kitting & SKU Consolidation')" class="block text-center py-3.5 px-5 rounded-xl border border-slate-300 text-brand-navy hover:border-brand-navy hover:bg-slate-50 font-bold text-sm transition-colors">
-                        Quote a Consolidated Kit
-                    </a>
-                </div>
-
-                <!-- Offering 3: Market Research & On-Site Facility Vetting -->
-                <div data-tier-card="2" class="tier-card hidden md:flex rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 flex-col justify-between shadow-sm">
-                    <div>
-                        <div class="inline-block self-start px-3 py-1 rounded-lg bg-amber-50 text-amber-900 border border-amber-200 text-[11px] font-extrabold uppercase tracking-wider mb-3 mode-badge">
-                            FAR Part 10 &amp; Field Audits
-                        </div>
-                        <h3 class="text-lg font-extrabold text-brand-navy">Market Research &amp; Site Vetting</h3>
-                        <div class="my-3 flex items-baseline gap-2">
-                            <span class="text-2xl sm:text-3xl font-black text-brand-navy mode-price">Fixed-Price</span>
-                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mode-cadence">GPC / 3–10 Day Delivery</span>
-                        </div>
-                        <p class="text-slate-600 text-sm mb-5 mode-sub">Boots-on-the-ground facility walkthroughs and FAR Part 10 domestic supplier intelligence verifying physical readiness, quality systems, and open capacity.</p>
-                        <ul class="space-y-2.5 text-sm text-slate-600 border-t border-slate-100 pt-5 mb-6 mode-list">
-                            <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-blue mt-1"></i><span>Regional lodging &amp; domestic plant walkthroughs (Ohio / Midwest)</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-blue mt-1"></i><span>Buy American, Berry Amendment &amp; NDAA Sec. 889 source screening</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-blue mt-1"></i><span>ISO 9001, CNC/press capacity &amp; facility compliance verification</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fas fa-check text-brand-blue mt-1"></i><span>NAICS 541611, 541614 &amp; 541910 photo-documented briefs</span></li>
-                        </ul>
-                    </div>
-                    <a href="#contact" onclick="selectInquiry('FAR Part 10 Market Research or On-Site Facility Vetting', 'Consulting & Market Research')" class="block text-center py-3.5 px-5 rounded-xl border border-slate-300 text-brand-navy hover:border-brand-navy hover:bg-slate-50 font-bold text-sm transition-colors">
-                        Scope Research / Vetting
+                    <a href="#contact" onclick="selectInquiry('the $3,600 90 Day Supplier Diversification Pilot for our facility', 'Shop Owner: $3,600 90-Day Diversification Pilot')"
+                        class="block text-center py-3.5 px-5 rounded-xl bg-brand-gold hover:bg-brand-brightgold text-brand-navy font-extrabold text-sm transition-all shadow-sm">
+                        Apply for the 90 Day Pilot &rarr;
                     </a>
                 </div>
             </div>
 
-            <!-- Fast-Turn Contracting Officer Strip -->
-            <div class="mt-6 rounded-2xl bg-brand-navy text-white p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-md">
+            <!-- Regional Community Hub Banner -->
+            <div class="mt-6 rounded-2xl bg-white border border-slate-200 p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-xs">
                 <div class="space-y-1">
-                    <p class="text-xs font-extrabold uppercase tracking-wider text-brand-brightgold">
-                        <i class="fas fa-bolt mr-1"></i>Need a Fast Room-Block Quote, PWS Review, or Capability Statement?
+                    <p class="text-xs font-extrabold uppercase tracking-wider text-brand-blue">
+                        <i class="fas fa-map-location-dot mr-1.5"></i>Free Regional Community Resource
                     </p>
-                    <p class="text-sm sm:text-base font-bold text-white">Send Your Dates, Room Count, Mileage Radius, or SOW Directly</p>
-                    <p class="text-xs sm:text-sm text-slate-300">We return compliant, per-diem-aligned quotes within 24 hours—formatted cleanly for GPC cardholders, WOSB set-asides, and FAR Part 13 contract files.</p>
+                    <p class="text-sm sm:text-base font-extrabold text-brand-navy">Run a shop in Ross, Pike, Pickaway, Fayette, or Fairfield County?</p>
+                    <p class="text-xs sm:text-sm text-slate-600">Pin your facility for free and join local shop-floor discussions on our sister publication, <strong>SouthCentralOhio.com</strong>.</p>
                 </div>
-                <a href="#contact" onclick="selectInquiry('a fast 24-hour Government Lodging / Room-Block quote', 'Government Workforce Lodging & Billeting (NAICS 721110)')" class="shrink-0 w-full sm:w-auto text-center px-5 py-3 rounded-xl bg-brand-gold hover:bg-brand-brightgold text-brand-navy font-extrabold text-xs sm:text-sm transition-all">
-                    Submit Lodging RFQ
+                <a href="https://southcentralohio.com" target="_blank" rel="noopener noreferrer"
+                    class="shrink-0 w-full sm:w-auto text-center px-5 py-3 rounded-xl bg-slate-100 hover:bg-brand-navy text-brand-navy hover:text-white font-bold text-xs sm:text-sm transition-all">
+                    Visit SouthCentralOhio.com <i class="fas fa-arrow-up-right-from-square ml-1 text-[10px]"></i>
                 </a>
             </div>
         </div>
     </section>
 
     <!-- =====================================================================
-         3. DIRECT GOVERNMENT CAPABILITIES (6 EXPANDABLE SERVICE LINES)
+         5. HOW SOURCING & MULTI-SHOP EXECUTION WORKS (3-STEP STEPPER)
          ===================================================================== -->
-    <section id="capabilities" class="py-12 md:py-24 transition-colors">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 md:mb-12">
-                <div class="max-w-2xl">
-                    <span class="text-xs font-extrabold uppercase tracking-wider text-brand-blue">Direct Agency Capabilities</span>
-                    <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-1 mb-2">Workforce Lodging, Billeting &amp; Mission Support</h2>
-                    <p class="text-slate-600 text-sm sm:text-lg">Structured for direct federal purchasing under NAICS 721110 / PSC V231, GPC micro-purchases, and simplified acquisitions.</p>
-                </div>
-
-                <!-- Mobile Carousel Arrow Controls -->
-                <div class="flex md:hidden items-center justify-between bg-slate-100 px-3 py-2 rounded-xl border border-slate-200/70">
-                    <span class="text-xs font-bold text-slate-600"><i class="fas fa-arrows-left-right text-brand-blue mr-1.5"></i>Swipe or tap cards</span>
-                    <div class="flex items-center gap-1.5">
-                        <button type="button" id="service-prev" aria-label="Previous Capability" class="w-8 h-8 rounded-lg bg-white text-slate-700 border border-slate-200 flex items-center justify-center active:scale-95 shadow-sm">
-                            <i class="fas fa-chevron-left text-xs"></i>
-                        </button>
-                        <button type="button" id="service-next" aria-label="Next Capability" class="w-8 h-8 rounded-lg bg-white text-slate-700 border border-slate-200 flex items-center justify-center active:scale-95 shadow-sm">
-                            <i class="fas fa-chevron-right text-xs"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Horizontal Snap Carousel on Mobile / 3-Col Grid on Desktop -->
-            <div id="services-carousel" class="flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 overflow-x-auto md:overflow-visible snap-x snap-mandatory no-scrollbar pb-2 -mx-4 px-4 md:mx-0 md:px-0 items-start">
-
-                <!-- Capability 1 (Default Expanded): Military & National Guard Billeting (UTA/RSD) -->
-                <div class="service-card snap-center shrink-0 w-[85vw] sm:w-[340px] md:w-auto rounded-2xl bg-white border border-brand-blue/50 ring-1 ring-brand-blue/10 shadow-sm transition-all">
-                    <button type="button" aria-expanded="true" class="service-toggle w-full text-left p-5 sm:p-6 flex items-start justify-between gap-3 cursor-pointer">
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-10 h-10 rounded-xl bg-brand-navy text-brand-brightgold flex items-center justify-center text-base shrink-0 mt-0.5">
-                                <i class="fas fa-hotel"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-base sm:text-lg font-extrabold text-brand-navy leading-snug">Military &amp; Guard Billeting (UTA / RSD)</h3>
-                                <span class="service-hint inline-flex items-center gap-1 text-[11px] font-bold text-brand-blue mt-1">
-                                    <span>Hide details</span>
-                                </span>
-                            </div>
-                        </div>
-                        <span class="w-8 h-8 rounded-full bg-blue-50 text-brand-navy flex items-center justify-center shrink-0 transition-transform duration-200 rotate-180 service-chevron">
-                            <i class="fas fa-chevron-down text-xs"></i>
-                        </span>
-                    </button>
-                    <div class="service-body px-5 sm:px-6 pb-5 sm:pb-6 pt-1 border-t border-slate-100">
-                        <p class="text-sm text-slate-600 leading-relaxed mb-3">Dedicated single and double occupancy room blocks for Regularly Scheduled Drills (RSD/UTA) and unit training events within strict base mileage radii.</p>
-                        <ul class="space-y-1.5 text-xs font-medium text-slate-700">
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i>Interior-corridor, FEMA fire-safe &amp; ADA compliant properties</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i>Authorization list sign-in tracking &amp; zero member card holds</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Capability 2: Federal TDY, Training & Surge Crew Lodging -->
-                <div class="service-card snap-center shrink-0 w-[85vw] sm:w-[340px] md:w-auto rounded-2xl bg-white border border-slate-200 hover:border-brand-blue/50 shadow-sm transition-all">
-                    <button type="button" aria-expanded="false" class="service-toggle w-full text-left p-5 sm:p-6 flex items-start justify-between gap-3 cursor-pointer">
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-10 h-10 rounded-xl bg-blue-50 text-brand-navy flex items-center justify-center text-base shrink-0 mt-0.5">
-                                <i class="fas fa-bed"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-base sm:text-lg font-extrabold text-brand-navy leading-snug">TDY, Training &amp; Emergency Surge Lodging</h3>
-                                <span class="service-hint inline-flex items-center gap-1 text-[11px] font-bold text-brand-blue mt-1">
-                                    <span>Tap to expand</span>
-                                </span>
-                            </div>
-                        </div>
-                        <span class="w-8 h-8 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center shrink-0 transition-transform duration-200 service-chevron">
-                            <i class="fas fa-chevron-down text-xs"></i>
-                        </span>
-                    </button>
-                    <div class="service-body hidden px-5 sm:px-6 pb-5 sm:pb-6 pt-1 border-t border-slate-100">
-                        <p class="text-sm text-slate-600 leading-relaxed mb-3">Fast-turnaround workforce lodging for traveling agency personnel, defense seminars, infrastructure inspectors, and emergency response mobilizations.</p>
-                        <ul class="space-y-1.5 text-xs font-medium text-slate-700">
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i>Rates structured at or below GSA locality per diem caps</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i>Flexible check-in/out adjustments &amp; late-arrival management</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Capability 3: Consolidated Billing & Roster Reconciliation -->
-                <div class="service-card snap-center shrink-0 w-[85vw] sm:w-[340px] md:w-auto rounded-2xl bg-white border border-slate-200 hover:border-brand-blue/50 shadow-sm transition-all">
-                    <button type="button" aria-expanded="false" class="service-toggle w-full text-left p-5 sm:p-6 flex items-start justify-between gap-3 cursor-pointer">
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-10 h-10 rounded-xl bg-brand-navy text-brand-brightgold flex items-center justify-center text-base shrink-0 mt-0.5">
-                                <i class="fas fa-file-invoice-dollar"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-base sm:text-lg font-extrabold text-brand-navy leading-snug">Consolidated Billing &amp; Roster Control</h3>
-                                <span class="service-hint inline-flex items-center gap-1 text-[11px] font-bold text-brand-blue mt-1">
-                                    <span>Tap to expand</span>
-                                </span>
-                            </div>
-                        </div>
-                        <span class="w-8 h-8 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center shrink-0 transition-transform duration-200 service-chevron">
-                            <i class="fas fa-chevron-down text-xs"></i>
-                        </span>
-                    </button>
-                    <div class="service-body hidden px-5 sm:px-6 pb-5 sm:pb-6 pt-1 border-t border-slate-100">
-                        <p class="text-sm text-slate-600 leading-relaxed mb-3">Eliminate administrative headaches from multi-folio hotel billing. We reconcile signed check-in rosters, verify tax exemptions, and submit one clean invoice.</p>
-                        <ul class="space-y-1.5 text-xs font-medium text-slate-700">
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i>5-day post-event itemized billing via WAWF / PIEE or GPC</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i>Incidentals separated automatically to individual travelers</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Capability 4: Kitting & SKU Consolidation -->
-                <div class="service-card snap-center shrink-0 w-[85vw] sm:w-[340px] md:w-auto rounded-2xl bg-white border border-slate-200 hover:border-brand-blue/50 shadow-sm transition-all">
-                    <button type="button" aria-expanded="false" class="service-toggle w-full text-left p-5 sm:p-6 flex items-start justify-between gap-3 cursor-pointer">
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-10 h-10 rounded-xl bg-blue-50 text-brand-navy flex items-center justify-center text-base shrink-0 mt-0.5">
-                                <i class="fas fa-boxes-stacked"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-base sm:text-lg font-extrabold text-brand-navy leading-snug">Kitting &amp; SKU Consolidation</h3>
-                                <span class="service-hint inline-flex items-center gap-1 text-[11px] font-bold text-brand-blue mt-1">
-                                    <span>Tap to expand</span>
-                                </span>
-                            </div>
-                        </div>
-                        <span class="w-8 h-8 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center shrink-0 transition-transform duration-200 service-chevron">
-                            <i class="fas fa-chevron-down text-xs"></i>
-                        </span>
-                    </button>
-                    <div class="service-body hidden px-5 sm:px-6 pb-5 sm:pb-6 pt-1 border-t border-slate-100">
-                        <p class="text-sm text-slate-600 leading-relaxed mb-3">Consolidating multi-vendor tools, hardware, inert training aids, and field consumables into single-SKU ready-to-issue kits with QA verification.</p>
-                        <ul class="space-y-1.5 text-xs font-medium text-slate-700">
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i>MIL-STD-2073 / MIL-STD-129 labeling &amp; lot traceability</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i>GPC ready up to $15K; cuts multi-vendor PO friction</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Capability 5: Consulting & Market Research -->
-                <div class="service-card snap-center shrink-0 w-[85vw] sm:w-[340px] md:w-auto rounded-2xl bg-white border border-slate-200 hover:border-brand-blue/50 shadow-sm transition-all">
-                    <button type="button" aria-expanded="false" class="service-toggle w-full text-left p-5 sm:p-6 flex items-start justify-between gap-3 cursor-pointer">
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-10 h-10 rounded-xl bg-brand-navy text-brand-brightgold flex items-center justify-center text-base shrink-0 mt-0.5">
-                                <i class="fas fa-magnifying-glass-chart"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-base sm:text-lg font-extrabold text-brand-navy leading-snug">Consulting &amp; Market Research</h3>
-                                <span class="service-hint inline-flex items-center gap-1 text-[11px] font-bold text-brand-blue mt-1">
-                                    <span>Tap to expand</span>
-                                </span>
-                            </div>
-                        </div>
-                        <span class="w-8 h-8 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center shrink-0 transition-transform duration-200 service-chevron">
-                            <i class="fas fa-chevron-down text-xs"></i>
-                        </span>
-                    </button>
-                    <div class="service-body hidden px-5 sm:px-6 pb-5 sm:pb-6 pt-1 border-t border-slate-100">
-                        <p class="text-sm text-slate-600 leading-relaxed mb-3">Independent supply chain consulting and FAR Part 10 market research identifying capable, compliant domestic small-business manufacturers and commercial vendors.</p>
-                        <ul class="space-y-1.5 text-xs font-medium text-slate-700">
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i>NAICS 541611, 541614 &amp; 541910 aligned deliverables</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i>Domestic availability, pricing &amp; Buy American / Berry analysis</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Capability 6: Site Walkthroughs & Facility Vetting -->
-                <div class="service-card snap-center shrink-0 w-[85vw] sm:w-[340px] md:w-auto rounded-2xl bg-white border border-slate-200 hover:border-brand-blue/50 shadow-sm transition-all">
-                    <button type="button" aria-expanded="false" class="service-toggle w-full text-left p-5 sm:p-6 flex items-start justify-between gap-3 cursor-pointer">
-                        <div class="flex items-start gap-3.5">
-                            <div class="w-10 h-10 rounded-xl bg-blue-50 text-brand-navy flex items-center justify-center text-base shrink-0 mt-0.5">
-                                <i class="fas fa-clipboard-check"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-base sm:text-lg font-extrabold text-brand-navy leading-snug">Site Walkthroughs &amp; Facility Vetting</h3>
-                                <span class="service-hint inline-flex items-center gap-1 text-[11px] font-bold text-brand-blue mt-1">
-                                    <span>Tap to expand</span>
-                                </span>
-                            </div>
-                        </div>
-                        <span class="w-8 h-8 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center shrink-0 transition-transform duration-200 service-chevron">
-                            <i class="fas fa-chevron-down text-xs"></i>
-                        </span>
-                    </button>
-                    <div class="service-body hidden px-5 sm:px-6 pb-5 sm:pb-6 pt-1 border-t border-slate-100">
-                        <p class="text-sm text-slate-600 leading-relaxed mb-3">Physical, on-site pre-award walkthroughs verifying lodging property standards (security, fire/safety, bus access) as well as domestic machine shop and molding capacity.</p>
-                        <ul class="space-y-1.5 text-xs font-medium text-slate-700">
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i>Pre-award readiness checks across Ohio &amp; Midwest corridors</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-brand-blue"></i>Photo-documented compliance &amp; capability scorecards</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Mobile Carousel Dot Indicators -->
-            <div id="services-dots" class="flex md:hidden items-center justify-center gap-2 mt-4">
-                <button type="button" aria-label="Slide 1" data-slide="0" class="service-dot h-2 w-6 rounded-full bg-brand-navy transition-all"></button>
-                <button type="button" aria-label="Slide 2" data-slide="1" class="service-dot h-2 w-2 rounded-full bg-slate-300 transition-all"></button>
-                <button type="button" aria-label="Slide 3" data-slide="2" class="service-dot h-2 w-2 rounded-full bg-slate-300 transition-all"></button>
-                <button type="button" aria-label="Slide 4" data-slide="3" class="service-dot h-2 w-2 rounded-full bg-slate-300 transition-all"></button>
-                <button type="button" aria-label="Slide 5" data-slide="4" class="service-dot h-2 w-2 rounded-full bg-slate-300 transition-all"></button>
-                <button type="button" aria-label="Slide 6" data-slide="5" class="service-dot h-2 w-2 rounded-full bg-slate-300 transition-all"></button>
-            </div>
-        </div>
-    </section>
-
-    <!-- =====================================================================
-         4. HOW AGENCIES ORDER (3-STEP FEDERAL EXECUTION WORKFLOW)
-         ===================================================================== -->
-    <section id="process" class="py-12 md:py-24 bg-slate-50 border-y border-slate-200/70 transition-colors">
+    <section id="process" class="py-12 md:py-20 bg-white transition-colors">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6 md:mb-10">
                 <div class="max-w-2xl">
-                    <span class="text-xs font-extrabold uppercase tracking-wider text-brand-blue">Acquisition Workflow</span>
-                    <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-1 mb-2">Fast, Compliant Ordering From Quote to Check-Out</h2>
-                    <p class="text-slate-600 text-sm sm:text-lg">Built around GSA per diem discipline, FAR Part 13 speed, and clean audit-file documentation.</p>
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-brand-blue">Simple Execution</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-1 mb-2">From RFQ to Dock Delivery Without the Friction</h2>
+                    <p class="text-slate-600 text-sm sm:text-base">One accountable WOSB point of contact managing quoting, vetting, and delivery across vetted Ohio floors.</p>
                 </div>
-                <div class="inline-flex items-center gap-2 self-start sm:self-end px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-bold text-brand-navy shadow-sm">
+                <div class="inline-flex items-center gap-2 self-start sm:self-end px-3 py-1.5 rounded-full bg-slate-50 border border-slate-200 text-xs font-bold text-brand-navy">
                     <span class="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
                     <span id="process-step-counter">Phase 1 of 3</span>
                 </div>
@@ -1004,32 +853,32 @@
                 </div>
 
                 <!-- Step Selector Tabs -->
-                <div role="tablist" aria-label="Federal Ordering Steps" class="grid grid-cols-3 border-b border-slate-100 bg-slate-50/70">
+                <div role="tablist" aria-label="Sourcing Steps" class="grid grid-cols-3 border-b border-slate-100 bg-slate-50/70">
                     <button type="button" role="tab" aria-selected="true" data-step="0"
                         class="process-tab cursor-pointer p-3.5 sm:p-5 text-left border-b-2 border-brand-navy bg-white transition-all active:scale-[0.99]">
                         <div class="flex items-center gap-2 mb-1">
                             <span class="step-badge w-6 h-6 rounded-lg bg-brand-navy text-brand-brightgold text-xs font-extrabold flex items-center justify-center">01</span>
-                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-brand-blue hidden sm:inline">Quote</span>
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-brand-blue hidden sm:inline">Intake</span>
                         </div>
-                        <p class="text-xs sm:text-sm font-bold text-brand-navy leading-tight">24-Hr FFP Quote</p>
+                        <p class="text-xs sm:text-sm font-bold text-brand-navy leading-tight">Send Print or BOM</p>
                     </button>
 
                     <button type="button" role="tab" aria-selected="false" data-step="1"
                         class="process-tab cursor-pointer p-3.5 sm:p-5 text-left border-b-2 border-transparent hover:bg-white/60 transition-all active:scale-[0.99]">
                         <div class="flex items-center gap-2 mb-1">
                             <span class="step-badge w-6 h-6 rounded-lg bg-slate-200 text-slate-600 text-xs font-extrabold flex items-center justify-center">02</span>
-                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 hidden sm:inline">Award</span>
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 hidden sm:inline">Match</span>
                         </div>
-                        <p class="text-xs sm:text-sm font-bold text-slate-600 leading-tight">Block &amp; Award</p>
+                        <p class="text-xs sm:text-sm font-bold text-slate-600 leading-tight">Vetted Floor Quote</p>
                     </button>
 
                     <button type="button" role="tab" aria-selected="false" data-step="2"
                         class="process-tab cursor-pointer p-3.5 sm:p-5 text-left border-b-2 border-transparent hover:bg-white/60 transition-all active:scale-[0.99]">
                         <div class="flex items-center gap-2 mb-1">
                             <span class="step-badge w-6 h-6 rounded-lg bg-slate-200 text-slate-600 text-xs font-extrabold flex items-center justify-center">03</span>
-                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 hidden sm:inline">Reconcile</span>
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 hidden sm:inline">Deliver</span>
                         </div>
-                        <p class="text-xs sm:text-sm font-bold text-slate-600 leading-tight">Roster &amp; Billing</p>
+                        <p class="text-xs sm:text-sm font-bold text-slate-600 leading-tight">Single WOSB Closeout</p>
                     </button>
                 </div>
 
@@ -1038,22 +887,22 @@
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                         <div class="lg:col-span-7 space-y-3">
                             <span id="process-phase-tag" class="inline-block text-xs font-extrabold text-brand-navy bg-blue-50 px-3 py-1 rounded-lg">
-                                STEP 01 &bull; REQUIREMENT INTAKE &amp; 24-HR QUOTE
+                                STEP 01 &bull; RFQ &amp; CAPACITY INTAKE
                             </span>
                             <h3 id="process-title" class="text-xl sm:text-2xl font-extrabold text-brand-navy">
-                                Send Your Lodging Dates, Room Count, or SOW
+                                Share Your Part Specs, Tonnage, or Kitting Scope
                             </h3>
                             <p id="process-desc" class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                                Share your check-in/check-out dates, single/double room mix, mileage radius, or supply/research SOW. We verify FEMA fire safety, ADA compliance, and GSA per diem rates and return an itemized Firm-Fixed-Price quote within 24 hours.
+                                Send us your part drawings, material requirements, press tonnage, or multi-SKU kitting list. We review compliance requirements (ISO 9001, Buy American, Berry, or MIL-STD packaging) and match your job to vetted Ohio capacity.
                             </p>
                         </div>
 
                         <div class="lg:col-span-5 bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200/70">
-                            <p class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-3">Audit-File Documentation Included</p>
+                            <p class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-3">What You Get</p>
                             <ul id="process-deliverables" class="space-y-2.5 text-xs sm:text-sm font-medium text-slate-700">
-                                <li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-brand-blue mt-0.5"></i><span>Itemized FFP quote with CAGE 23WQ7 &amp; UEI NHRHWGBQ2MV3</span></li>
-                                <li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-brand-blue mt-0.5"></i><span>Verified FEMA Fire Safety, ADA &amp; GSA Per Diem alignment</span></li>
-                                <li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-brand-blue mt-0.5"></i><span>NAICS 721110 / PSC V231 &amp; WOSB small-business credit</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-brand-blue mt-0.5"></i><span>24-hour response from Megan French directly</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-brand-blue mt-0.5"></i><span>Verified domestic capability and open shift confirmation</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fas fa-check-circle text-brand-blue mt-0.5"></i><span>Clean CAGE 23WQ7 / UEI NHRHWGBQ2MV3 WOSB quote</span></li>
                             </ul>
                         </div>
                     </div>
@@ -1075,7 +924,7 @@
 
                     <button type="button" id="process-next-btn"
                         class="cursor-pointer inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-navy hover:bg-brand-blue text-white text-xs sm:text-sm font-bold shadow-sm transition-all active:scale-95">
-                        <span id="process-next-label">Next: Block &amp; Award</span>
+                        <span id="process-next-label">Next: Vetted Floor Quote</span>
                         <i class="fas fa-arrow-right text-xs text-brand-brightgold"></i>
                     </button>
                 </div>
@@ -1084,104 +933,104 @@
     </section>
 
     <!-- =====================================================================
-         5. FEDERAL VENDOR PROFILE, NAICS MATRIX & LEADERSHIP
+         6. FEDERAL & COMMERCIAL VENDOR PROFILE, NAICS MATRIX & LEADERSHIP
          ===================================================================== -->
-    <section id="vendor-profile" class="py-12 md:py-24 transition-colors">
+    <section id="vendor-profile" class="py-12 md:py-20 bg-slate-50 border-t border-slate-200/70 transition-colors">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-                <!-- Left 7 Cols: Federal Vendor Profile & NAICS Codes -->
+                <!-- Left 7 Cols: Vendor Profile & NAICS Codes -->
                 <div class="lg:col-span-7 space-y-6">
                     <div>
-                        <span class="text-xs font-extrabold uppercase tracking-wider text-brand-blue">Federal Vendor Profile</span>
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-brand-blue">Vendor Profile &amp; Credentials</span>
                         <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-1">About MEG AND GREG GROUP, LLC</h2>
                         <p class="text-slate-600 text-sm sm:text-base leading-relaxed mt-3">
-                            Headquartered in Southern Ohio and led by Founder, CEO &amp; Procurement Director <a href="https://meganfrench.tech/" target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-blue hover:text-brand-navy underline decoration-brand-blue/40 underline-offset-4 transition-colors">Megan French</a>, <strong>MEG AND GREG GROUP, LLC</strong> is an active Woman-Owned Small Business (WOSB) specializing in government workforce lodging, military billeting coordination, and rapid field logistics—backed by domestic kitting, market research, and supplier vetting capabilities.
+                            Headquartered in Chillicothe, Ohio and led by Founder &amp; CEO <a href="https://meganfrench.tech/" target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-blue hover:text-brand-navy underline decoration-brand-blue/40 underline-offset-4 transition-colors">Megan French</a>, <strong>MEG AND GREG GROUP, LLC</strong> is an active Woman-Owned Small Business (WOSB) acting as a single domestic point of contact for vetted South Central Ohio manufacturing capacity, kitting, market research, and supplier development.
                         </p>
                     </div>
 
                     <!-- Primary NAICS Matrix -->
                     <div class="rounded-3xl border border-slate-200 bg-white overflow-hidden shadow-sm">
                         <div class="bg-slate-50 px-5 py-3.5 border-b border-slate-200 flex items-center justify-between gap-2">
-                            <h3 class="text-xs font-extrabold uppercase tracking-wider text-brand-navy">Primary NAICS &amp; Service Alignment</h3>
-                            <span class="text-[11px] font-bold text-slate-500">SAM.gov Registered</span>
+                            <h3 class="text-xs font-extrabold uppercase tracking-wider text-brand-navy">Primary NAICS &amp; Procurement Alignment</h3>
+                            <span class="text-[11px] font-bold text-slate-500">SAM.gov Active</span>
                         </div>
                         <div class="divide-y divide-slate-100 text-xs sm:text-sm">
                             <div class="px-5 py-3 flex items-center justify-between gap-4 bg-blue-50/40">
-                                <span class="font-extrabold text-brand-navy shrink-0">721110 <span class="text-[10px] font-bold text-brand-blue ml-1">(PSC V231)</span></span>
-                                <span class="text-slate-800 font-semibold text-right">Hotels &amp; Motels — Workforce Lodging &amp; Billeting</span>
-                            </div>
-                            <div class="px-5 py-3 flex items-center justify-between gap-4">
-                                <span class="font-extrabold text-brand-navy shrink-0">561599</span>
-                                <span class="text-slate-600 text-right">Room-Block Coordination &amp; Reservation Services</span>
-                            </div>
-                            <div class="px-5 py-3 flex items-center justify-between gap-4">
                                 <span class="font-extrabold text-brand-navy shrink-0">541614</span>
-                                <span class="text-slate-600 text-right">Process, Physical Distribution &amp; Logistics Consulting</span>
-                            </div>
-                            <div class="px-5 py-3 flex items-center justify-between gap-4">
-                                <span class="font-extrabold text-brand-navy shrink-0">541611</span>
-                                <span class="text-slate-600 text-right">Administrative &amp; General Management Consulting</span>
-                            </div>
-                            <div class="px-5 py-3 flex items-center justify-between gap-4">
-                                <span class="font-extrabold text-brand-navy shrink-0">541910</span>
-                                <span class="text-slate-600 text-right">Market Research &amp; Facility Capability Assessments</span>
+                                <span class="text-slate-800 font-semibold text-right">Process, Physical Distribution &amp; Supply Chain Consulting</span>
                             </div>
                             <div class="px-5 py-3 flex items-center justify-between gap-4">
                                 <span class="font-extrabold text-brand-navy shrink-0">488991 / 561910</span>
                                 <span class="text-slate-600 text-right">Packing, Crating, Labeling &amp; Multi-SKU Kitting</span>
                             </div>
                             <div class="px-5 py-3 flex items-center justify-between gap-4">
+                                <span class="font-extrabold text-brand-navy shrink-0">541910</span>
+                                <span class="text-slate-600 text-right">FAR Part 10 Market Research &amp; Facility Vetting</span>
+                            </div>
+                            <div class="px-5 py-3 flex items-center justify-between gap-4">
+                                <span class="font-extrabold text-brand-navy shrink-0">541611</span>
+                                <span class="text-slate-600 text-right">Administrative &amp; Supplier Readiness Consulting</span>
+                            </div>
+                            <div class="px-5 py-3 flex items-center justify-between gap-4">
                                 <span class="font-extrabold text-brand-navy shrink-0">339999</span>
-                                <span class="text-slate-600 text-right">Inert Training Aids, Field Kits &amp; Domestic Supplies</span>
+                                <span class="text-slate-600 text-right">Custom Domestic Assemblies, Field Kits &amp; Supplies</span>
+                            </div>
+                            <div class="px-5 py-3 flex items-center justify-between gap-4">
+                                <span class="font-extrabold text-brand-navy shrink-0">Partner Floors</span>
+                                <span class="text-slate-600 text-right">ISO 9001 Molding (326199) &amp; CNC Machining (332710)</span>
                             </div>
                         </div>
                     </div>
 
-                    <div class="pt-1">
+                    <div class="pt-1 flex flex-wrap items-center gap-5">
                         <a href="https://meganfrench.tech/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-brand-navy hover:text-brand-blue transition-colors group">
-                            <span>Executive Leadership Profile: Megan French (meganfrench.tech)</span>
-                            <i class="fas fa-arrow-up-right-from-square text-xs text-brand-blue group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+                            <span>Leadership Profile: meganfrench.tech</span>
+                            <i class="fas fa-arrow-up-right-from-square text-xs text-brand-blue"></i>
+                        </a>
+                        <a href="https://southcentralohio.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-brand-navy hover:text-brand-blue transition-colors group">
+                            <span>Regional Hub: SouthCentralOhio.com</span>
+                            <i class="fas fa-arrow-up-right-from-square text-xs text-brand-blue"></i>
                         </a>
                     </div>
                 </div>
 
-                <!-- Right 5 Cols: Copyable Federal Registration Card + Why Agencies Use Us -->
+                <!-- Right 5 Cols: Copyable Registration Card + Why Buyers Use Us -->
                 <div class="lg:col-span-5 space-y-4">
-                    <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 space-y-4">
+                    <div class="p-6 rounded-3xl bg-white border border-slate-200 space-y-4 shadow-sm">
                         <div class="flex items-center justify-between">
                             <h3 class="text-sm font-extrabold uppercase tracking-wider text-brand-navy">Registration &amp; Payment</h3>
-                            <button type="button" onclick="copyText('Legal Name: MEG AND GREG GROUP, LLC\nStatus: WOSB\nCAGE: 23WQ7\nUEI: NHRHWGBQ2MV3\nPrimary Lodging: NAICS 721110 / PSC V231\nGPC Accepted: Yes (Up to $15,000)\nElectronic Billing: WAWF / PIEE\nEmail: inquiries@megandgreg.us', 'Copied full vendor profile block')"
+                            <button type="button" onclick="copyText('Legal Name: MEG AND GREG GROUP, LLC\nStatus: WOSB\nCAGE: 23WQ7\nUEI: NHRHWGBQ2MV3\nCore Capacity: ISO 9001 Injection Molding (125-400T), CNC Machining, Kitting, Vetting\nPayment: Commercial PO, GPC ($15K), Stripe, WAWF / PIEE\nEmail: inquiries@megandgreg.us', 'Copied full vendor profile block')"
                                 class="cursor-pointer text-xs font-bold text-brand-blue hover:text-brand-navy transition-colors">
                                 <i class="fas fa-copy mr-1"></i>Copy All
                             </button>
                         </div>
 
                         <div class="grid grid-cols-2 gap-3 text-xs">
-                            <div class="p-3 rounded-2xl bg-white border border-slate-200">
+                            <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200">
                                 <span class="block text-[10px] font-bold uppercase text-slate-400">CAGE Code</span>
                                 <strong class="text-sm text-brand-navy">23WQ7</strong>
                             </div>
-                            <div class="p-3 rounded-2xl bg-white border border-slate-200">
+                            <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200">
                                 <span class="block text-[10px] font-bold uppercase text-slate-400">UEI</span>
                                 <strong class="text-sm text-brand-navy">NHRHWGBQ2MV3</strong>
                             </div>
-                            <div class="p-3 rounded-2xl bg-white border border-slate-200">
-                                <span class="block text-[10px] font-bold uppercase text-slate-400">Lodging Code</span>
-                                <strong class="text-sm text-brand-navy">721110 / V231</strong>
+                            <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200">
+                                <span class="block text-[10px] font-bold uppercase text-slate-400">Certification</span>
+                                <strong class="text-sm text-brand-navy">WOSB</strong>
                             </div>
-                            <div class="p-3 rounded-2xl bg-white border border-slate-200">
+                            <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200">
                                 <span class="block text-[10px] font-bold uppercase text-slate-400">Billing Ready</span>
-                                <strong class="text-sm text-emerald-700">GPC &amp; WAWF</strong>
+                                <strong class="text-sm text-emerald-700">PO, GPC &amp; WAWF</strong>
                             </div>
                         </div>
                     </div>
 
                     <div class="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs">
-                        <h3 class="text-base font-extrabold text-brand-navy">Why Contracting Officers Choose Us</h3>
+                        <h3 class="text-base font-extrabold text-brand-navy">Why Buyers &amp; Primes Work With Us</h3>
                         <ul class="mt-3 space-y-2.5 text-xs sm:text-sm text-slate-600">
-                            <li class="flex items-start gap-2.5"><i class="fas fa-shield-halved text-brand-gold mt-0.5"></i><span><strong>Direct Principal Accountability:</strong> Every room block, roster check, and site walkthrough is overseen directly by Megan French—no call-center handoffs.</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fas fa-hotel text-brand-blue mt-0.5"></i><span><strong>Zero-Friction Billeting:</strong> FEMA/ADA verified properties, GSA per diem discipline, no member credit card deposits, and reconciled sign-in rosters.</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fas fa-file-contract text-emerald-600 mt-0.5"></i><span><strong>Clean Audit Trail:</strong> Itemized GPC receipts, WAWF 2-in-1 invoicing, and WOSB small-business credit on every award.</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fas fa-shield-halved text-brand-gold mt-0.5"></i><span><strong>Boots on the Ground:</strong> We personally walk our partner floors in Ross, Pike, Pickaway, Fayette, and Fairfield counties.</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fas fa-industry text-brand-blue mt-0.5"></i><span><strong>Domestic Midwest Speed:</strong> Reshore parts out of overseas bottlenecks onto real ISO 9001 Ohio presses and CNC spindles.</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fas fa-file-contract text-emerald-600 mt-0.5"></i><span><strong>Clean WOSB Spend:</strong> One accountable partner, itemized receipts, and WOSB diversity credit on every commercial or federal PO.</span></li>
                         </ul>
                     </div>
                 </div>
@@ -1190,18 +1039,19 @@
     </section>
 
     <!-- =====================================================================
-         6. GOVERNMENT LODGING, RFQ & GPC ORDER DESK
+         7. RFQ & INQUIRY DESK (FORMSPREE ENDPOINT: xeadgapj PRESERVED)
          ===================================================================== -->
-    <section id="contact" class="no-print py-12 md:py-24 bg-slate-50 border-t border-slate-200/70 transition-colors">
+    <section id="contact" class="no-print py-12 md:py-24 bg-white border-t border-slate-200/70 transition-colors">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
             <div class="rounded-3xl overflow-hidden shadow-xl border border-slate-200 grid grid-cols-1 lg:grid-cols-12">
                 <!-- Left Info Panel -->
                 <div class="lg:col-span-5 bg-brand-navy text-white p-7 sm:p-10 flex flex-col justify-between">
                     <div>
-                        <span class="text-xs font-extrabold uppercase tracking-wider text-brand-brightgold">Government Lodging &amp; RFQ Desk</span>
-                        <h3 class="text-2xl sm:text-3xl font-extrabold mt-2 mb-3">Request a Lodging Quote or Send an SOW</h3>
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-brand-brightgold">RFQ &amp; Partner Desk</span>
+                        <h3 class="text-2xl sm:text-3xl font-extrabold mt-2 mb-3">Send an RFQ or Connect Your Shop</h3>
                         <p class="text-slate-300 text-sm leading-relaxed mb-7">
-                            Contracting Officers, Lodging Managers, and GPC cardholders: share your check-in dates, room count, mileage radius, or procurement scope below for a compliant written quote within one business day.
+                            <strong>Buyers:</strong> Share your part specs, press tonnage, kitting list, or vetting request for a response within one business day.<br><br>
+                            <strong>Shop Owners:</strong> Reach out to book your $950 Visibility Audit, apply for the 90 Day Pilot, or list open capacity.
                         </p>
 
                         <div class="space-y-3.5 text-sm">
@@ -1220,13 +1070,13 @@
 
                             <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-white/5 border border-white/10 text-slate-200">
                                 <i class="fas fa-location-dot text-brand-brightgold"></i>
-                                <span class="text-xs sm:text-sm">Southern Ohio HQ &bull; Nationwide Lodging &amp; Delivery</span>
+                                <span class="text-xs sm:text-sm">Chillicothe, Ohio &bull; Nationwide Delivery</span>
                             </div>
 
                             <a href="https://meganfrench.tech/" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-between p-3.5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 transition-colors text-slate-200">
                                 <div class="flex items-center gap-3">
                                     <i class="fas fa-user-tie text-brand-brightgold"></i>
-                                    <span class="text-xs sm:text-sm">Megan French | CEO &amp; Procurement Director</span>
+                                    <span class="text-xs sm:text-sm">Megan French | CEO &amp; Principal</span>
                                 </div>
                                 <i class="fas fa-arrow-up-right-from-square text-xs text-slate-400"></i>
                             </a>
@@ -1237,8 +1087,8 @@
                         <a href="https://www.linkedin.com/in/mflogistics" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-11 h-11 rounded-xl bg-white/10 hover:bg-brand-gold hover:text-brand-navy flex items-center justify-center transition-colors">
                             <i class="fab fa-linkedin-in text-base"></i>
                         </a>
-                        <a href="https://meganfrench.tech/" target="_blank" rel="noopener noreferrer" aria-label="meganfrench.tech" class="w-11 h-11 rounded-xl bg-white/10 hover:bg-brand-gold hover:text-brand-navy flex items-center justify-center transition-colors">
-                            <i class="fas fa-globe text-base"></i>
+                        <a href="https://southcentralohio.com/" target="_blank" rel="noopener noreferrer" aria-label="SouthCentralOhio.com" class="w-11 h-11 rounded-xl bg-white/10 hover:bg-brand-gold hover:text-brand-navy flex items-center justify-center transition-colors">
+                            <i class="fas fa-map-location-dot text-base"></i>
                         </a>
                         <a href="mailto:inquiries@megandgreg.us" aria-label="Email" class="w-11 h-11 rounded-xl bg-white/10 hover:bg-brand-gold hover:text-brand-navy flex items-center justify-center transition-colors">
                             <i class="fas fa-envelope text-base"></i>
@@ -1246,74 +1096,74 @@
                     </div>
                 </div>
 
-                <!-- Right Formspree AJAX Form (Preserves .us endpoint https://formspree.io/f/xeagadpj) -->
+                <!-- Right Formspree AJAX Form (Preserves exact .us endpoint https://formspree.io/f/xeagadpj) -->
                 <div class="lg:col-span-7 bg-white p-7 sm:p-10">
                     <form id="contactForm" action="https://formspree.io/f/xeagadpj" method="POST" class="space-y-4">
-                        <input type="hidden" name="_subject" value="Federal Lodging / RFQ Inquiry from megandgreg.us">
+                        <input type="hidden" name="_subject" value="Manufacturing Capacity / RFQ Inquiry from megandgreg.us">
                         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
-                                <label for="name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Name &amp; Title *</label>
-                                <input type="text" id="name" name="name" placeholder="Jane Smith, Contracting Officer" required
+                                <label for="name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Your Name &amp; Title *</label>
+                                <input type="text" id="name" name="name" placeholder="Jordan Miller, Sourcing Manager" required
                                     class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-base sm:text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-blue focus:border-transparent transition-all">
                             </div>
                             <div>
-                                <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Agency / Official Email *</label>
-                                <input type="email" id="email" name="email" placeholder="jane.smith@agency.gov" required
+                                <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Work Email *</label>
+                                <input type="email" id="email" name="email" placeholder="jordan@company.com" required
                                     class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-base sm:text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-blue focus:border-transparent transition-all">
                             </div>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
-                                <label for="agency" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Agency / Wing / Command</label>
-                                <input type="text" id="agency" name="agency" placeholder="e.g. Air National Guard, USACE, DLA, State of Ohio"
+                                <label for="company" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Company / Shop / Agency</label>
+                                <input type="text" id="company" name="company" placeholder="e.g. OEM Buyer, Prime, or Local Shop"
                                     class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-base sm:text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-blue focus:border-transparent transition-all">
                             </div>
                             <div>
-                                <label for="sector" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Capability / Requirement *</label>
+                                <label for="sector" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">What Do You Need? *</label>
                                 <select id="sector" name="sector"
                                     class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-base sm:text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-blue focus:border-transparent transition-all">
-                                    <option value="Government Workforce Lodging & Billeting (NAICS 721110)">Government Workforce Lodging &amp; Billeting (NAICS 721110)</option>
-                                    <option value="Military / National Guard UTA & RSD Lodging">Military / National Guard UTA &amp; RSD Lodging</option>
-                                    <option value="TDY, Training & Emergency Surge Lodging">TDY, Training &amp; Emergency Surge Lodging</option>
-                                    <option value="GPC Micro-Purchase (Up to $15,000)">GPC Micro-Purchase (Up to $15,000)</option>
-                                    <option value="Kitting & SKU Consolidation">Kitting &amp; SKU Consolidation</option>
-                                    <option value="Consulting & Market Research">Consulting &amp; Market Research</option>
-                                    <option value="Site Walkthroughs & Facility Vetting">Site Walkthroughs &amp; Facility Vetting</option>
-                                    <option value="Sources Sought / RFI / WOSB Teaming">Sources Sought / RFI / WOSB Teaming</option>
+                                    <option value="Buyer RFQ: Injection Molding (125 to 400 Ton)">Buyer RFQ: Injection Molding (125 to 400 Ton)</option>
+                                    <option value="Buyer RFQ: CNC Machining & Fabrication">Buyer RFQ: CNC Machining &amp; Fabrication</option>
+                                    <option value="Buyer RFQ: Kitting, Packaging & Warehousing">Buyer RFQ: Kitting, Packaging &amp; Warehousing</option>
+                                    <option value="Buyer RFQ: Multi-Shop Coordination & Sourcing">Buyer RFQ: Multi-Shop Coordination &amp; Sourcing</option>
+                                    <option value="P-Card / Fixed-Price Audit or Research">P-Card / Fixed-Price Audit, Walkthrough, or Research</option>
+                                    <option value="Shop Owner: $950 Visibility Audit">Shop Owner: $950 Manufacturing Visibility Audit</option>
+                                    <option value="Shop Owner: $3,600 90-Day Diversification Pilot">Shop Owner: $3,600 90 Day Diversification Pilot</option>
+                                    <option value="Shop Owner: Join Vetted Capacity Network">Shop Owner: Join Vetted Capacity Network</option>
                                 </select>
                             </div>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
-                                <label for="solicitation_ref" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Solicitation # or Payment Method <span class="text-slate-400 font-normal normal-case">(Optional)</span></label>
-                                <input type="text" id="solicitation_ref" name="solicitation_ref" placeholder="e.g. RFQ #, GPC P-Card, BPA, or WAWF"
+                                <label for="timeline" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Target Timeline or PO Type <span class="text-slate-400 font-normal normal-case">(Optional)</span></label>
+                                <input type="text" id="timeline" name="timeline" placeholder="e.g. Q1 Run, Commercial PO, GPC P-Card"
                                     class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-base sm:text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-blue focus:border-transparent transition-all">
                             </div>
                             <div>
-                                <label for="compliance" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Compliance / Spec Requirement <span class="text-slate-400 font-normal normal-case">(Optional)</span></label>
+                                <label for="compliance" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Quality / Spec Requirement <span class="text-slate-400 font-normal normal-case">(Optional)</span></label>
                                 <select id="compliance" name="compliance"
                                     class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-base sm:text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-blue focus:border-transparent transition-all">
-                                    <option value="FEMA Fire Safety / ADA / GSA Per Diem Compliant">FEMA Fire Safety / ADA / GSA Per Diem Compliant</option>
-                                    <option value="Standard Commercial / Itemized GPC Receipt">Standard Commercial / Itemized GPC Receipt</option>
-                                    <option value="Berry Amendment / NDAA Sec. 889 Domestic">Berry Amendment / NDAA Sec. 889 Domestic</option>
+                                    <option value="ISO 9001 Commercial / Industrial">ISO 9001 Commercial / Industrial</option>
+                                    <option value="Defense / Buy American / Berry / Sec. 889">Defense / Buy American / Berry / Sec. 889</option>
                                     <option value="MIL-STD-129 / MIL-STD-2073 Packaging">MIL-STD-129 / MIL-STD-2073 Packaging</option>
                                     <option value="FAR Part 10 Market Research / Vetting Report">FAR Part 10 Market Research / Vetting Report</option>
+                                    <option value="Shop Owner Program / General Inquiry">Shop Owner Program / General Inquiry</option>
                                 </select>
                             </div>
                         </div>
 
                         <div>
-                            <label for="message" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Lodging Dates, Room Count, Location, or SOW Details *</label>
-                            <textarea id="message" name="message" rows="4" placeholder="Share check-in/out dates, single/double room count, base/site mileage radius, or kit/research requirements..." required
+                            <label for="message" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Project Specs, Machine Needs, or Shop Details *</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Share material, quantity, press tonnage, tolerance notes, or tell us about your shop's open capacity..." required
                                 class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-base sm:text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-blue focus:border-transparent transition-all"></textarea>
                         </div>
 
                         <button type="submit" id="submitBtn" class="cursor-pointer w-full py-4 px-6 rounded-2xl bg-brand-navy hover:bg-brand-blue active:scale-[0.99] text-white font-extrabold text-sm sm:text-base shadow-md transition-all">
-                            Submit Lodging / Federal Requirement (24-Hr Response)
+                            Send Inquiry (24-Hour Response)
                         </button>
                     </form>
                 </div>
@@ -1342,15 +1192,15 @@
                         <span class="block text-base sm:text-lg font-extrabold tracking-tight text-white">
                             MEG AND GREG GROUP, LLC
                         </span>
-                        <span class="block text-xs text-slate-400 mt-0.5">WOSB &bull; CAGE: 23WQ7 &bull; UEI: NHRHWGBQ2MV3 &bull; NAICS 721110</span>
+                        <span class="block text-xs text-slate-400 mt-0.5">WOSB &bull; CAGE: 23WQ7 &bull; UEI: NHRHWGBQ2MV3 &bull; Chillicothe, Ohio</span>
                     </div>
                 </a>
 
                 <span class="hidden sm:block h-8 w-px bg-white/10"></span>
 
-                <a href="https://meganfrench.tech/" target="_blank" rel="noopener noreferrer" class="text-left group">
-                    <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-300 group-hover:text-white transition-colors">Executive Leadership</span>
-                    <span class="block text-xs text-slate-400 group-hover:text-brand-brightgold transition-colors">meganfrench.tech &rarr;</span>
+                <a href="https://southcentralohio.com/" target="_blank" rel="noopener noreferrer" class="text-left group">
+                    <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-300 group-hover:text-white transition-colors">Regional Hub</span>
+                    <span class="block text-xs text-slate-400 group-hover:text-brand-brightgold transition-colors">SouthCentralOhio.com &rarr;</span>
                 </a>
             </div>
 
@@ -1360,7 +1210,7 @@
         </div>
     </footer>
 
-    <!-- P-Card Pre-Checkout Summary Modal (Replaces Separate Checkout Pages) -->
+    <!-- P-Card Pre-Checkout Summary Modal -->
     <div id="pcard-modal" role="dialog" aria-modal="true" aria-labelledby="pcard-modal-title" aria-hidden="true"
         class="no-print fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm">
         <div class="relative w-full max-w-lg rounded-3xl bg-white shadow-2xl border border-slate-200 overflow-hidden step-animate">
@@ -1371,7 +1221,7 @@
                     <h3 id="pcard-modal-title" class="text-lg sm:text-xl font-extrabold leading-tight">Service Name</h3>
                     <p id="pcard-modal-turnaround" class="text-xs text-slate-300 mt-1">Turnaround info</p>
                 </div>
-                <button type="button" onclick="closePcardCheckout()" aria-label="Close P-Card Checkout Summary"
+                <button type="button" onclick="closePcardCheckout()" aria-label="Close Checkout Summary"
                     class="cursor-pointer w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center shrink-0 transition-colors">
                     <i class="fas fa-times"></i>
                 </button>
@@ -1385,7 +1235,7 @@
                         <span id="pcard-modal-price" class="text-2xl font-black text-brand-navy">$0</span>
                     </div>
                     <div class="text-right text-[11px] font-semibold text-slate-600">
-                        <span class="block text-emerald-700 font-extrabold"><i class="fas fa-check-circle mr-1"></i>GSA SmartPay / P-Card</span>
+                        <span class="block text-emerald-700 font-extrabold"><i class="fas fa-check-circle mr-1"></i>P-Card / Stripe Ready</span>
                         <span>CAGE: 23WQ7 &bull; WOSB</span>
                     </div>
                 </div>
@@ -1397,7 +1247,7 @@
 
                 <div class="p-3.5 rounded-xl bg-blue-50/70 border border-brand-blue/20 text-xs text-slate-700 leading-relaxed">
                     <i class="fas fa-info-circle text-brand-blue mr-1.5"></i>
-                    <strong>After Checkout:</strong> Stripe emails your itemized receipt immediately. Megan French will reach out within 2 business hours to confirm your target shop, site, or sourcing parameters.
+                    <strong>After Checkout:</strong> Stripe emails your itemized receipt immediately. Megan French will reach out within 2 business hours to confirm your target shop, site, or sourcing scope.
                 </div>
 
                 <div class="space-y-2.5 pt-1">
@@ -1419,10 +1269,7 @@
     <!-- Interactive Logic -->
     <script>
         /* =====================================================================
-           STRIPE PAYMENT LINKS CONFIGURATION
-           Paste your live https://buy.stripe.com/... links below for each item.
-           Until a live link is added, clicking checkout guides the buyer to the
-           pre-filled RFQ/Order form so no broken link is ever shown.
+           LIVE STRIPE PAYMENT LINKS CONFIGURATION (PRESERVED)
            ===================================================================== */
         const STRIPE_PAYMENT_LINKS = {
             audit: 'https://buy.stripe.com/6oUeVd6Fv2220IL93O3AY03',
@@ -1436,12 +1283,12 @@
                 price: '$950',
                 naics: 'NAICS 541611 / 541614 • WOSB',
                 turnaround: 'Flat Fee • 3-Business-Day Turnaround',
-                sector: 'GPC Micro-Purchase (Up to $15,000)',
+                sector: 'Shop Owner: $950 Visibility Audit',
                 deliverables: [
-                    '60-second buyer vetting & digital capability audit',
-                    'ISO/AS9100, SAM.gov & NDAA Sec. 889 compliance check',
-                    'Written readiness scorecard & gap remediation brief',
-                    'Itemized PDF receipt for cardholder audit file'
+                    '60-second buyer vetting and digital capability audit',
+                    'ISO/AS9100, SAM.gov, and NDAA Sec. 889 compliance check',
+                    'Written readiness scorecard and gap remediation brief',
+                    'Itemized PDF receipt for your records or audit file'
                 ]
             },
             walkthrough: {
@@ -1449,11 +1296,11 @@
                 price: '$1,250',
                 naics: 'NAICS 541910 / 541614 • WOSB',
                 turnaround: 'Flat Fee • Photo-Backed Report in 72 Hours',
-                sector: 'Site Walkthroughs & Facility Vetting',
+                sector: 'P-Card / Fixed-Price Audit or Research',
                 deliverables: [
-                    'In-person Ohio Valley / regional facility walkthrough',
-                    'Physical verification of equipment, capacity & shop floor',
-                    'Photo-documented compliance & readiness report in 72 hours',
+                    'In-person Ohio Valley or regional facility walkthrough',
+                    'Physical verification of equipment, capacity, and shop floor',
+                    'Photo-documented compliance and readiness report in 72 hours',
                     'Itemized PDF receipt for cardholder audit file'
                 ]
             },
@@ -1462,10 +1309,10 @@
                 price: '$2,100',
                 naics: 'FAR Part 10 • NAICS 541910 • WOSB',
                 turnaround: 'Flat Fee • 5-Business-Day Delivery',
-                sector: 'Consulting & Market Research',
+                sector: 'P-Card / Fixed-Price Audit or Research',
                 deliverables: [
-                    'Vetted shortlist of 5–10 capable regional shops with RFQ contacts',
-                    'Buy American, Berry Amendment & NDAA Sec. 889 screening',
+                    'Vetted shortlist of 5 to 10 capable regional shops with RFQ contacts',
+                    'Buy American, Berry Amendment, and NDAA Sec. 889 screening',
                     'Audit-ready FAR Part 10 summary brief for contract file',
                     'Itemized PDF receipt for cardholder audit file'
                 ]
@@ -1499,7 +1346,7 @@
                 modal.classList.add('flex');
                 modal.setAttribute('aria-hidden', 'false');
             } catch (err) {
-                console.error('Error opening P-Card checkout modal:', err);
+                console.error('Error opening checkout modal:', err);
             }
         }
 
@@ -1550,7 +1397,7 @@
         }
 
         /**
-         * Copies text reliably across browsers and sandboxed iframes using execCommand fallback.
+         * Copies text reliably across browsers using execCommand fallback.
          * @param {string} text - Text to copy.
          * @param {string} confirmMsg - Toast confirmation text.
          */
@@ -1567,18 +1414,14 @@
                 const copied = document.execCommand('copy');
                 document.body.removeChild(tempEl);
 
-                if (copied) {
-                    showToast(confirmMsg || 'Copied to clipboard');
-                } else {
-                    showToast(text);
-                }
+                showToast(copied ? (confirmMsg || 'Copied to clipboard') : text);
             } catch (err) {
                 showToast(text);
             }
         }
 
         /**
-         * Pre-populates the Federal RFQ form when an agency visitor clicks a capability CTA.
+         * Pre-populates the RFQ/Inquiry form when a visitor clicks a capability CTA.
          * @param {string} topic - Description inserted into message field.
          * @param {string} sectorValue - Exact <option> value inside #sector.
          */
@@ -1590,7 +1433,7 @@
                 }
                 const messageBox = document.getElementById('message');
                 if (messageBox) {
-                    messageBox.value = `Hello MEG AND GREG GROUP, our office would like to request information / a quote regarding ${topic}. `;
+                    messageBox.value = `Hello Megan, I would like to connect regarding ${topic}. `;
                     setTimeout(() => messageBox.focus(), 350);
                 }
             } catch (err) {
@@ -1602,7 +1445,7 @@
             const yearEl = document.getElementById('year');
             if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-            /* 1. Sticky Header Elevation & Mobile Bottom Nav Active Tracking */
+            /* 1. Sticky Header Elevation & Slide-Over Drawer */
             const siteHeader = document.getElementById('site-header');
             const navbar = document.getElementById('navbar');
             const hamburgerBtn = document.getElementById('hamburger-menu-btn');
@@ -1612,10 +1455,6 @@
             const navDrawerClose = document.getElementById('nav-drawer-close');
             const drawerNavLinks = document.querySelectorAll('.drawer-nav-link');
 
-            /**
-             * Opens or closes the top hamburger navigation drawer cleanly.
-             * @param {boolean} shouldOpen
-             */
             function setNavDrawerState(shouldOpen) {
                 try {
                     if (!navDrawer || !navBackdrop || !hamburgerBtn) return;
@@ -1654,14 +1493,8 @@
                     setNavDrawerState(!isOpen);
                 });
             }
-
-            if (navDrawerClose) {
-                navDrawerClose.addEventListener('click', () => setNavDrawerState(false));
-            }
-
-            if (navBackdrop) {
-                navBackdrop.addEventListener('click', () => setNavDrawerState(false));
-            }
+            if (navDrawerClose) navDrawerClose.addEventListener('click', () => setNavDrawerState(false));
+            if (navBackdrop) navBackdrop.addEventListener('click', () => setNavDrawerState(false));
 
             document.addEventListener('keydown', (e) => {
                 if (e.key === 'Escape' && hamburgerBtn && hamburgerBtn.getAttribute('aria-expanded') === 'true') {
@@ -1687,21 +1520,9 @@
                 pcardProceedBtn.addEventListener('click', () => {
                     if (!activePcardKey) return;
                     const stripeUrl = STRIPE_PAYMENT_LINKS[activePcardKey];
-                    const item = PCARD_CATALOG[activePcardKey];
-
                     if (stripeUrl && stripeUrl.startsWith('https://')) {
                         window.open(stripeUrl, '_blank', 'noopener,noreferrer');
                         closePcardCheckout();
-                    } else {
-                        closePcardCheckout();
-                        selectInquiry(`a P-Card payment link for the ${item.price} ${item.title}`, item.sector);
-                        showToast('Direct Stripe link is being finalized—submit below and we will email your P-Card link immediately.');
-                        const contactEl = document.getElementById('contact');
-                        if (contactEl) {
-                            const headerHeight = siteHeader ? siteHeader.offsetHeight : 96;
-                            const topPos = contactEl.getBoundingClientRect().top + window.scrollY - headerHeight - 8;
-                            window.scrollTo({ top: Math.max(0, topPos), behavior: 'smooth' });
-                        }
                     }
                 });
             }
@@ -1711,7 +1532,7 @@
                     if (!activePcardKey) return;
                     const item = PCARD_CATALOG[activePcardKey];
                     closePcardCheckout();
-                    selectInquiry(`a formal written quote for the ${item.price} ${item.title} (P-Card)`, item.sector);
+                    selectInquiry(`a formal written quote for the ${item.price} ${item.title}`, item.sector);
                     const contactEl = document.getElementById('contact');
                     if (contactEl) {
                         const headerHeight = siteHeader ? siteHeader.offsetHeight : 96;
@@ -1738,9 +1559,10 @@
                 });
             });
 
+            /* Mobile Bottom Navigation Active Tracking */
             const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
             const mobileNavIndicator = document.getElementById('mobile-nav-indicator');
-            const trackedSections = ['acquisition', 'capabilities', 'process', 'vendor-profile', 'contact']
+            const trackedSections = ['capacity', 'pcard-menu', 'shop-programs', 'vendor-profile', 'contact']
                 .map(id => document.getElementById(id))
                 .filter(Boolean);
 
@@ -1820,181 +1642,7 @@
             window.addEventListener('scroll', updateScrollState, { passive: true });
             updateScrollState();
 
-            /* 2. Hero Interactive Agency Requirement Selector */
-            const pillarTabs = document.querySelectorAll('.pillar-tab');
-            const pillarBadge = document.getElementById('pillar-badge');
-            const pillarMetric = document.getElementById('pillar-metric');
-            const pillarHeading = document.getElementById('pillar-heading');
-            const pillarDesc = document.getElementById('pillar-desc');
-            const pillarCta = document.getElementById('pillar-cta');
-            const pillarCtaText = document.getElementById('pillar-cta-text');
-
-            const pillarData = {
-                lodging: {
-                    badge: 'NAICS 721110 • PSC V231 • WOSB',
-                    metric: 'GSA Per Diem Compliant • FEMA Fire & ADA Verified • Zero Member Deposits',
-                    heading: 'Turnkey Room Blocks for Drill Weekends, Training Rotations & Mobilizations',
-                    desc: 'We source, contract, and manage compliant lodging blocks within your required base or site mileage radius. From 10-room TDY training classes to 100+ room National Guard UTA/RSD drill weekends, we handle roster sign-in sheets, shift changes, and single-invoice WAWF or GPC billing.',
-                    inquiry: 'a Government Workforce Lodging / Room-Block RFQ quote',
-                    sector: 'Government Workforce Lodging & Billeting (NAICS 721110)',
-                    ctaText: 'Request 24-Hr Lodging Quote'
-                },
-                micropurchase: {
-                    badge: 'FAR Part 13.2 • Up to $15,000 GPC',
-                    metric: '24-Hr Itemized Quotes • Zero RFP Delay • WOSB Credit',
-                    heading: 'Execute Rapid Government Purchase Card Orders With Full Audit Documentation',
-                    desc: 'Federal cardholders and contracting specialists can procure short-term TDY lodging blocks, consolidated supply kits, or facility vetting briefs directly under the $15,000 micro-purchase threshold with itemized Level-3 receipts and fast turnaround.',
-                    inquiry: 'a Micro-Purchase (GPC) order under $15,000',
-                    sector: 'GPC Micro-Purchase (Up to $15,000)',
-                    ctaText: 'Request 24-Hr GPC Quote'
-                },
-                kitting: {
-                    badge: 'NAICS 488991 / 561910 / 339999',
-                    metric: 'Single-SKU Consolidation • MIL-STD-129 / 2073 Ready',
-                    heading: 'Consolidate Multi-Vendor Parts & Supplies Into Ready-to-Issue Kits',
-                    desc: 'Stop juggling 15 vendor POs and partial shipments. We source, inspect, bag, barcode, and pack hardware, tools, maintenance sets, or inert training aids into single-SKU kits delivered on one compliant WOSB invoice.',
-                    inquiry: 'Kitting & SKU Consolidation for our agency requirement',
-                    sector: 'Kitting & SKU Consolidation',
-                    ctaText: 'Submit a Kit BOM'
-                },
-                vetting: {
-                    badge: 'NAICS 541611 / 541614 / 541910',
-                    metric: 'FAR Part 10 Market Research • On-Site Property & Plant Audits',
-                    heading: 'Verify Lodging Facilities & Domestic Suppliers Before Award',
-                    desc: 'Put experienced procurement eyes on the ground before committing contract funds. We conduct FAR Part 10 market research and physical walkthroughs verifying lodging security/ADA standards or domestic manufacturing capacity.',
-                    inquiry: 'FAR Part 10 Market Research or On-Site Facility Vetting',
-                    sector: 'Site Walkthroughs & Facility Vetting',
-                    ctaText: 'Request Site Vetting'
-                }
-            };
-
-            pillarTabs.forEach(tab => {
-                tab.addEventListener('click', () => {
-                    const key = tab.getAttribute('data-pillar');
-                    const data = pillarData[key];
-                    if (!data) return;
-
-                    pillarTabs.forEach(t => {
-                        const isSelected = t === tab;
-                        const icon = t.querySelector('i');
-                        const dot = t.querySelector('.pillar-dot');
-                        t.setAttribute('aria-selected', String(isSelected));
-
-                        if (isSelected) {
-                            t.classList.add('border-2', 'border-brand-navy', 'bg-blue-50/70', 'text-brand-navy');
-                            t.classList.remove('border', 'border-slate-200', 'bg-slate-50/60', 'text-slate-700');
-                            if (icon) { icon.classList.add('text-brand-navy'); icon.classList.remove('text-slate-400'); }
-                            if (dot) { dot.classList.add('bg-brand-navy'); dot.classList.remove('bg-transparent'); }
-                        } else {
-                            t.classList.remove('border-2', 'border-brand-navy', 'bg-blue-50/70', 'text-brand-navy');
-                            t.classList.add('border', 'border-slate-200', 'bg-slate-50/60', 'text-slate-700');
-                            if (icon) { icon.classList.remove('text-brand-navy'); icon.classList.add('text-slate-400'); }
-                            if (dot) { dot.classList.remove('bg-brand-navy'); dot.classList.add('bg-transparent'); }
-                        }
-                    });
-
-                    if (pillarBadge) pillarBadge.textContent = data.badge;
-                    if (pillarMetric) pillarMetric.textContent = data.metric;
-                    if (pillarHeading) pillarHeading.textContent = data.heading;
-                    if (pillarDesc) pillarDesc.textContent = data.desc;
-                    if (pillarCtaText) pillarCtaText.textContent = data.ctaText;
-                    if (pillarCta) {
-                        pillarCta.setAttribute('onclick', `selectInquiry('${data.inquiry}', '${data.sector}')`);
-                    }
-                });
-            });
-
-            /* 3. Interactive Capabilities Accordions + Mobile Horizontal Carousel */
-            const serviceCards = document.querySelectorAll('.service-card');
-            serviceCards.forEach(card => {
-                const toggleBtn = card.querySelector('.service-toggle');
-                const body = card.querySelector('.service-body');
-                const chevron = card.querySelector('.service-chevron');
-                const hint = card.querySelector('.service-hint span');
-
-                if (!toggleBtn || !body) return;
-
-                toggleBtn.addEventListener('click', () => {
-                    const isExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
-                    const nextState = !isExpanded;
-
-                    toggleBtn.setAttribute('aria-expanded', String(nextState));
-                    body.classList.toggle('hidden', !nextState);
-
-                    if (nextState) {
-                        if (chevron) {
-                            chevron.classList.add('rotate-180', 'bg-blue-50', 'text-brand-navy');
-                            chevron.classList.remove('bg-slate-100', 'text-slate-600');
-                        }
-                        card.classList.add('border-brand-blue/50', 'ring-1', 'ring-brand-blue/10');
-                        if (hint) hint.textContent = 'Hide details';
-                    } else {
-                        if (chevron) {
-                            chevron.classList.remove('rotate-180', 'bg-blue-50', 'text-brand-navy');
-                            chevron.classList.add('bg-slate-100', 'text-slate-600');
-                        }
-                        card.classList.remove('border-brand-blue/50', 'ring-1', 'ring-brand-blue/10');
-                        if (hint) hint.textContent = 'Tap to expand';
-                    }
-                });
-            });
-
-            const carousel = document.getElementById('services-carousel');
-            const serviceDots = document.querySelectorAll('.service-dot');
-            const prevBtn = document.getElementById('service-prev');
-            const nextBtn = document.getElementById('service-next');
-
-            function updateCarouselDots() {
-                if (!carousel || serviceCards.length === 0) return;
-                const scrollLeft = carousel.scrollLeft;
-                let closestIdx = 0;
-                let minDiff = Infinity;
-
-                serviceCards.forEach((card, idx) => {
-                    const diff = Math.abs(card.offsetLeft - carousel.offsetLeft - scrollLeft);
-                    if (diff < minDiff) {
-                        minDiff = diff;
-                        closestIdx = idx;
-                    }
-                });
-
-                serviceDots.forEach((dot, idx) => {
-                    if (idx === closestIdx) {
-                        dot.classList.add('w-6', 'bg-brand-navy');
-                        dot.classList.remove('w-2', 'bg-slate-300');
-                    } else {
-                        dot.classList.remove('w-6', 'bg-brand-navy');
-                        dot.classList.add('w-2', 'bg-slate-300');
-                    }
-                });
-            }
-
-            if (carousel) {
-                carousel.addEventListener('scroll', updateCarouselDots, { passive: true });
-                serviceDots.forEach(dot => {
-                    dot.addEventListener('click', () => {
-                        const idx = parseInt(dot.getAttribute('data-slide'), 10);
-                        if (serviceCards[idx]) {
-                            carousel.scrollTo({
-                                left: serviceCards[idx].offsetLeft - carousel.offsetLeft,
-                                behavior: 'smooth'
-                            });
-                        }
-                    });
-                });
-                if (prevBtn && nextBtn) {
-                    prevBtn.addEventListener('click', () => {
-                        const cardWidth = serviceCards[0].offsetWidth + 16;
-                        carousel.scrollBy({ left: -cardWidth, behavior: 'smooth' });
-                    });
-                    nextBtn.addEventListener('click', () => {
-                        const cardWidth = serviceCards[0].offsetWidth + 16;
-                        carousel.scrollBy({ left: cardWidth, behavior: 'smooth' });
-                    });
-                }
-            }
-
-            /* 4. Interactive 3-Step Ordering Process Stepper */
+            /* 2. Interactive 3-Step Sourcing Workflow Stepper */
             const processTabs = document.querySelectorAll('.process-tab');
             const processDots = document.querySelectorAll('.process-dot');
             const processStage = document.getElementById('process-stage');
@@ -2010,37 +1658,37 @@
 
             const processStepsData = [
                 {
-                    tag: 'STEP 01 • REQUIREMENT INTAKE & 24-HR QUOTE',
-                    title: 'Send Your Lodging Dates, Room Count, or SOW',
-                    desc: 'Share your check-in/check-out dates, single/double room mix, mileage radius, or supply/research SOW. We verify FEMA fire safety, ADA compliance, and GSA per diem rates and return an itemized Firm-Fixed-Price quote within 24 hours.',
+                    tag: 'STEP 01 • RFQ & CAPACITY INTAKE',
+                    title: 'Share Your Part Specs, Tonnage, or Kitting Scope',
+                    desc: 'Send us your part drawings, material requirements, press tonnage, or multi-SKU kitting list. We review compliance requirements (ISO 9001, Buy American, Berry, or MIL-STD packaging) and match your job to vetted Ohio capacity.',
                     deliverables: [
-                        'Itemized FFP quote with CAGE 23WQ7 & UEI NHRHWGBQ2MV3',
-                        'Verified FEMA Fire Safety, ADA & GSA Per Diem alignment',
-                        'NAICS 721110 / PSC V231 & WOSB small-business credit'
+                        '24-hour response from Megan French directly',
+                        'Verified domestic capability and open shift confirmation',
+                        'Clean CAGE 23WQ7 / UEI NHRHWGBQ2MV3 WOSB quote'
                     ],
-                    nextLabel: 'Next: Block & Award'
+                    nextLabel: 'Next: Vetted Floor Quote'
                 },
                 {
-                    tag: 'STEP 02 • ROOM BLOCK LOCK & CONTRACT AWARD',
-                    title: 'Authorize via GPC Card, SAP Purchase Order, or BPA',
-                    desc: 'For short-term lodging blocks or kits up to $15,000, charge directly via GPC for immediate room-block confirmation. Larger drill schedules and multi-week events award cleanly via FAR Part 13 PO, WOSB set-aside, or BPA.',
+                    tag: 'STEP 02 • VETTED SHOP MATCH & QUOTE',
+                    title: 'Confirm Lead Times & Award via PO, GPC, or WAWF',
+                    desc: 'We coordinate directly with our vetted partner floors in South Central Ohio to confirm tooling, press or spindle availability, and delivery schedules. You approve one clear quote without chasing multiple small shops.',
                     deliverables: [
-                        'Written property commitment & zero member deposit guarantee',
-                        'Roster intake coordination & 4-day pre-arrival adjustments',
-                        'Dedicated single point of contact for the Lodging Manager / COR'
+                        'Direct confirmation from ISO 9001 and vetted regional shops',
+                        'Flexible payment: Commercial PO, GPC ($15K), or WAWF',
+                        'Single point of accountability from kickoff to inspection'
                     ],
-                    nextLabel: 'Next: Roster & Billing'
+                    nextLabel: 'Next: Single WOSB Closeout'
                 },
                 {
-                    tag: 'STEP 03 • CHECK-IN RECONCILIATION & AUDIT CLOSEOUT',
-                    title: 'Signed Roster Verification & Single-Invoice Closeout',
-                    desc: 'Upon completion of the stay or delivery, we reconcile every occupied room against the signed Contract Quarters Authorization Listing and submit one clean, audit-ready invoice within five business days.',
+                    tag: 'STEP 03 • PRODUCTION, KITTING & CLOSEOUT',
+                    title: 'Inspected Delivery & One Clean WOSB Invoice',
+                    desc: 'Parts are produced, kitted or packaged to spec, and shipped on time from our US 23 / US 35 corridor partners. You receive complete documentation, traceability, and WOSB spend credit on one consolidated invoice.',
                     deliverables: [
-                        'Signed traveler check-in roster & itemized nightly room log',
-                        'Tax-exemption applied; personal incidentals kept separate',
-                        'Electronic closeout via Level-3 GPC receipt or WAWF 2-in-1'
+                        'Material certifications and CoC documentation included',
+                        'Optional multi-dock staging and MIL-STD-129/2073 labeling',
+                        'Clean WOSB closeout via commercial invoice, GPC, or WAWF'
                     ],
-                    nextLabel: 'Request a 24-Hr Lodging Quote'
+                    nextLabel: 'Send an RFQ Now'
                 }
             ];
 
@@ -2129,7 +1777,7 @@
                     if (currentProcessStep < processStepsData.length - 1) {
                         renderProcessStep(currentProcessStep + 1);
                     } else {
-                        selectInquiry('a 24-hour Government Workforce Lodging / Room-Block quote', 'Government Workforce Lodging & Billeting (NAICS 721110)');
+                        selectInquiry('open domestic manufacturing capacity or a custom part quote', 'Buyer RFQ: Injection Molding (125 to 400 Ton)');
                         const contactEl = document.getElementById('contact');
                         if (contactEl) {
                             const headerHeight = siteHeader ? siteHeader.offsetHeight : 96;
@@ -2140,115 +1788,7 @@
                 });
             }
 
-            /* 5. Acquisition Mode Toggle (GPC Micro-Purchase vs. Simplified Acquisition / BPA) */
-            const acquisitionSwitch = document.getElementById('acquisition-switch');
-            const labelGpc = document.getElementById('label-gpc');
-            const labelSap = document.getElementById('label-sap');
-            const modeBadges = document.querySelectorAll('.mode-badge');
-            const modePrices = document.querySelectorAll('.mode-price');
-            const modeCadences = document.querySelectorAll('.mode-cadence');
-            const modeSubs = document.querySelectorAll('.mode-sub');
-
-            const acquisitionModes = {
-                gpc: [
-                    {
-                        badge: 'NAICS 721110 • PSC V231',
-                        price: 'Up to $15K',
-                        cadence: 'Short-Term TDY / GPC Block',
-                        sub: 'Rapidly deployable hotel room blocks for short-term training classes, agency site teams, and emergency mobilizations—billed cleanly on one GPC receipt.'
-                    },
-                    {
-                        badge: 'GPC Ready • FAR 13.2',
-                        price: 'Up to $15K',
-                        cadence: 'P-Card / Micro-Purchase',
-                        sub: 'Eliminate 15 separate vendor receipts. We source, inspect, bag, label, and deliver multi-vendor hardware, tools, or field supplies as a single consolidated SKU.'
-                    },
-                    {
-                        badge: 'FAR Part 10 & Field Audits',
-                        price: 'Fixed-Price',
-                        cadence: 'GPC / 3–10 Day Delivery',
-                        sub: 'Boots-on-the-ground facility walkthroughs and FAR Part 10 domestic supplier intelligence verifying physical readiness, quality systems, and open capacity.'
-                    }
-                ],
-                sap: [
-                    {
-                        badge: 'FAR Part 13 SAP / BPA',
-                        price: '$15K–$250K+',
-                        cadence: 'UTA / RSD & Multi-Week Blocks',
-                        sub: 'Recurring National Guard drill weekend lodging, multi-week training rotations, and WOSB set-aside billeting contracts billed electronically via WAWF / PIEE.'
-                    },
-                    {
-                        badge: 'FAR Part 13 SAP / PO',
-                        price: '$15K–$250K',
-                        cadence: 'WOSB Set-Aside / PO',
-                        sub: 'Recurring lot kitting, SKU consolidation, inert training aids, and MIL-STD-2073/129 fulfillment billed electronically via WAWF / PIEE.'
-                    },
-                    {
-                        badge: 'Multi-Site Program Support',
-                        price: 'Task Order',
-                        cadence: 'Firm-Fixed-Price / SAP',
-                        sub: 'Regional industrial base assessments, multi-facility pre-award walkthroughs, and standardized supplier readiness scorecards across Ohio and the Midwest.'
-                    }
-                ]
-            };
-
-            function setAcquisitionMode(isSap) {
-                if (acquisitionSwitch) acquisitionSwitch.checked = isSap;
-                const activeData = isSap ? acquisitionModes.sap : acquisitionModes.gpc;
-
-                modeBadges.forEach((el, idx) => { if (activeData[idx]) el.textContent = activeData[idx].badge; });
-                modePrices.forEach((el, idx) => { if (activeData[idx]) el.textContent = activeData[idx].price; });
-                modeCadences.forEach((el, idx) => { if (activeData[idx]) el.textContent = activeData[idx].cadence; });
-                modeSubs.forEach((el, idx) => { if (activeData[idx]) el.textContent = activeData[idx].sub; });
-
-                if (isSap) {
-                    labelSap.classList.add('bg-white', 'text-brand-navy', 'shadow-sm', 'font-bold');
-                    labelSap.classList.remove('text-slate-600', 'font-semibold');
-                    labelGpc.classList.remove('bg-white', 'text-brand-navy', 'shadow-sm', 'font-bold');
-                    labelGpc.classList.add('text-slate-600', 'font-semibold');
-                } else {
-                    labelGpc.classList.add('bg-white', 'text-brand-navy', 'shadow-sm', 'font-bold');
-                    labelGpc.classList.remove('text-slate-600', 'font-semibold');
-                    labelSap.classList.remove('bg-white', 'text-brand-navy', 'shadow-sm', 'font-bold');
-                    labelSap.classList.add('text-slate-600', 'font-semibold');
-                }
-            }
-
-            if (labelGpc && labelSap) {
-                labelGpc.addEventListener('click', () => setAcquisitionMode(false));
-                labelSap.addEventListener('click', () => setAcquisitionMode(true));
-            }
-
-            const tierTabs = document.querySelectorAll('.tier-tab');
-            const tierCards = document.querySelectorAll('.tier-card');
-
-            tierTabs.forEach(tab => {
-                tab.addEventListener('click', () => {
-                    const selectedTier = tab.getAttribute('data-tier');
-                    tierTabs.forEach(t => {
-                        const isMatch = t === tab;
-                        if (isMatch) {
-                            t.classList.add('bg-brand-navy', 'text-white', 'font-extrabold', 'shadow-sm');
-                            t.classList.remove('text-slate-600', 'font-bold');
-                        } else {
-                            t.classList.remove('bg-brand-navy', 'text-white', 'font-extrabold', 'shadow-sm');
-                            t.classList.add('text-slate-600', 'font-bold');
-                        }
-                    });
-
-                    tierCards.forEach(card => {
-                        if (card.getAttribute('data-tier-card') === selectedTier) {
-                            card.classList.remove('hidden');
-                            card.classList.add('flex', 'step-animate');
-                        } else {
-                            card.classList.add('hidden');
-                            card.classList.remove('flex', 'step-animate');
-                        }
-                    });
-                });
-            });
-
-            /* 6. Formspree AJAX Submission (.us Endpoint: https://formspree.io/f/xeagadpj) */
+            /* 3. Formspree AJAX Submission (.us Endpoint: https://formspree.io/f/xeagadpj) */
             const contactForm = document.getElementById('contactForm');
             const submitBtn = document.getElementById('submitBtn');
 
@@ -2257,7 +1797,7 @@
                     e.preventDefault();
                     const originalText = submitBtn.textContent;
                     submitBtn.disabled = true;
-                    submitBtn.textContent = 'Submitting Requirement...';
+                    submitBtn.textContent = 'Sending Inquiry...';
 
                     try {
                         const response = await fetch(contactForm.action, {
@@ -2268,7 +1808,7 @@
 
                         if (response.ok) {
                             contactForm.reset();
-                            showToast('Requirement received! Megan French will reply with your quote within 24 hours.');
+                            showToast('Inquiry received! Megan French will reply within 24 hours.');
                         } else {
                             const data = await response.json().catch(() => ({}));
                             const errorMsg = data.errors ? data.errors.map(err => err.message).join(', ') : 'Submission failed. Please try again.';
